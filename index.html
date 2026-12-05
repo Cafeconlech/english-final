@@ -1,0 +1,761 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>영어 기말 레벨업</title>
+<meta name="robots" content="noindex">
+<meta property="og:title" content="영어 기말 레벨업">
+<meta property="og:description" content="문법 열쇠 5개 · 쉬운 문제부터 · 단어 발음 · 모의고사 3회">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#e9eeec;--paper:#fff;--ink:#1b2a2a;--sub:#566665;--line:#cbd6d3;--soft:#f2f6f4;--green:#1d5b4c;--on:#fff;--red:#c25e0c;--redsoft:#fff1e2;--gold:#f4b400;--oksoft:#e2f1ea;
+--a:#1d5b4c;--ab:#d9ede4;--b:#a83a00;--bb:#ffe3cf;--c:#44587a;--cb:#e1e8f3;--mark:#fff3b0}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#111a19;--paper:#1a2625;--ink:#e6eeec;--sub:#9fb1ae;--line:#33433f;--soft:#21302e;--green:#7fd0b6;--on:#0e1f1a;--red:#ffb067;--redsoft:#3a2914;--gold:#ffd34d;--oksoft:#1b3a30;--a:#8fdcc2;--ab:#1c4337;--b:#ffb184;--bb:#4d2a15;--c:#b2c5e8;--cb:#2a3750;--mark:#5a4f15}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans KR","Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+button,textarea{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;text-align:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+main{max-width:680px;margin:0 auto;padding:20px 16px}
+h1{font-size:1.65rem;line-height:1.3;margin:0 0 6px;letter-spacing:-.02em}h2{font-size:1.15rem;margin:30px 0 10px}h3{font-size:1.05rem;margin:24px 0 6px}
+p{margin:0 0 10px}small,.s{font-size:.875rem;color:var(--sub)}
+.paper{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:18px;margin:12px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:9px 18px;border-radius:8px;border:1px solid var(--line);background:var(--paper);font-weight:600}
+.btn.p{background:var(--green);border-color:var(--green);color:var(--on)}.btn.w{width:100%}.btn:disabled{opacity:.45}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.row>.g{flex:1}
+nav{position:fixed;inset:auto 0 0;background:var(--paper);border-top:1px solid var(--line);display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom);z-index:5}
+nav button{flex:1;max-width:136px;min-height:60px;padding:0 2px;text-align:center;font-size:.85rem;font-weight:500;color:var(--sub);border-top:3px solid transparent}
+nav button.on{color:var(--green);font-weight:700;border-color:var(--green)}
+.list{display:grid;gap:8px}.li{display:flex;align-items:center;gap:12px;width:100%;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:13px 15px}
+.li .g{flex:1;min-width:0}.li b{display:block;line-height:1.4}.li .s{display:block;line-height:1.5}.li .r{flex:none;font-variant-numeric:tabular-nums;font-weight:600;color:var(--green)}.li .r.bad{color:var(--red)}
+.sheet{display:grid;grid-template-columns:repeat(10,1fr);gap:8px 4px;margin:14px 0 6px}
+.sheet div{position:relative;aspect-ratio:1;max-height:44px;display:grid;place-items:center;font-weight:600;font-variant-numeric:tabular-nums}
+.sheet svg,.mark svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;fill:none;stroke:var(--green);stroke-width:2.4;stroke-linecap:round}.sheet svg.t,.mark svg.t{stroke:var(--red);stroke-width:2;opacity:.8}
+.pen{stroke-dasharray:200;animation:pen .5s ease-out both}@keyframes pen{from{stroke-dashoffset:200}}
+@media(prefers-reduced-motion:reduce){.pen{animation:none}}
+.qh{display:flex;gap:10px;font-weight:600;font-size:1.06rem;line-height:1.55}
+.mark{position:relative;flex:none;min-width:30px;height:30px;display:grid;place-items:center;font-weight:700}
+.mark svg{inset:-7px;width:calc(100% + 14px);height:calc(100% + 14px)}
+.box{border:1px solid var(--ink);margin:20px 0 14px;padding:18px 14px 12px;position:relative;font-family:"Gowun Batang",serif;line-height:1.85}
+.box:before{content:"<보기>";position:absolute;top:-.95em;left:50%;transform:translateX(-50%);background:var(--paper);padding:0 10px;font:500 .875rem/1.9 "IBM Plex Sans KR",sans-serif}
+.box.c:before{content:"<조건>"}.box p:last-child{margin:0}u{text-underline-offset:4px;text-decoration-thickness:1.5px}
+.pass{font-family:"Gowun Batang",serif;line-height:1.95;border:1px solid var(--ink);padding:16px 15px;background:var(--paper)}.pass p:last-child{margin:0}.blank{display:inline-block;border:1px solid var(--ink);padding:0 28px}
+details{margin:10px 0}summary{cursor:pointer;font-weight:600;min-height:44px;padding:9px 0}
+.o{display:flex;gap:10px;width:100%;min-height:46px;padding:9px 10px;border-radius:8px;border:1px solid transparent}.o+.o{margin-top:3px}
+button.o:hover{background:var(--soft)}.o .n{flex:none;width:26px;height:26px;border:1px solid var(--sub);border-radius:50%;display:grid;place-items:center;font-size:.875rem;line-height:1}
+.o.sel{background:var(--soft);border-color:var(--ink)}.o.sel .n{background:var(--ink);color:var(--paper)}
+.o.ok{background:var(--oksoft);border-color:var(--green)}.o.ok .n{background:var(--green);color:var(--on);border-color:var(--green)}
+.o.no{background:var(--redsoft);border-color:var(--red)}.o.no .n{background:var(--red);color:var(--paper);border-color:var(--red)}
+.o em{display:block;font-style:normal;font-size:.9rem;color:var(--sub);line-height:1.5}.o.ok em,.o.no em{color:var(--ink)}
+.ex{border-top:2px solid var(--green);margin-top:14px;padding-top:12px}.ex .v{font-weight:700;color:var(--green);font-size:1.1rem}.ex .v.t{color:var(--red)}
+.rule{background:var(--mark);padding:11px 14px;border-radius:6px}
+table{border-collapse:collapse;width:100%;font-size:.94rem;margin:10px 0}th,td{border:1px solid var(--line);padding:8px 9px;text-align:left;vertical-align:top;line-height:1.55}th{background:var(--soft);white-space:nowrap;font-weight:600}
+ol.steps{padding-left:22px}ol.steps li{margin-bottom:8px}ul{padding-left:20px;margin:6px 0 12px}
+.bar{height:9px;background:var(--line);border-radius:3px;overflow:hidden}.bar i{display:block;height:100%;background:var(--green)}.bar i.bad{background:var(--red)}
+.sk{padding:10px 0;border-bottom:1px solid var(--line)}.sk:last-child{border:0}.sk .row{justify-content:space-between;margin-bottom:5px;flex-wrap:nowrap}.sk b{flex:none}
+.chips{display:flex;gap:7px;flex-wrap:wrap}.chip{border:1px solid var(--line);background:var(--paper);border-radius:22px;min-height:44px;padding:6px 15px;font-size:.93rem}.chip.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.top{position:sticky;top:0;z-index:4;background:var(--bg);padding:10px 0;display:flex;gap:10px;align-items:center;justify-content:space-between;font-variant-numeric:tabular-nums}
+.score{font-size:3.4rem;font-weight:700;line-height:1.1;color:var(--green);font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+textarea{width:100%;min-height:120px;border:1px solid var(--sub);border-radius:6px;background:var(--paper);padding:12px;line-height:1.7}
+.drill{text-align:center;font-size:1.9rem;line-height:1.5;font-weight:700;padding:34px 8px}mark{background:var(--mark);color:inherit;padding:2px 5px;border-radius:5px}
+.dopt{display:grid;gap:8px}.dopt .btn{flex-direction:column;gap:0;line-height:1.4;text-align:center}.dopt .btn.ok{background:var(--oksoft);border:2px solid var(--green)}.dopt .btn.no{background:var(--redsoft);border:2px solid var(--red)}
+label.ck{display:flex;gap:10px;padding:9px 0;align-items:flex-start}label.ck input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--green)}
+.back{min-height:44px;color:var(--sub);font-weight:500;padding:0}.omr{display:grid;grid-template-columns:repeat(10,1fr);gap:5px}.omr button{min-height:40px;padding:0;border:1px solid var(--line);border-radius:5px;text-align:center;font-size:.9rem;background:var(--paper)}.omr .d{background:var(--ink);color:var(--paper)}.omr .f{box-shadow:inset 0 -5px 0 var(--red)}
+.hero{background:linear-gradient(135deg,var(--ab),var(--paper) 70%);border-color:var(--green)}
+.goal{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:2px 0 8px;font-variant-numeric:tabular-nums}.goal b{font-size:3rem;line-height:1;color:var(--green);letter-spacing:-.03em}.goal span{color:var(--sub)}.goal .up{background:var(--green);color:var(--on);border-radius:20px;padding:2px 11px;font-weight:700;font-size:.95rem}
+.keys{display:grid;gap:6px;margin:14px 0}.key{display:flex;gap:10px;align-items:center;width:100%;min-height:48px;padding:8px 12px;border-radius:9px;border:1px dashed var(--sub);background:var(--paper)}
+.key .kc{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:700;background:var(--soft);color:var(--sub)}.key .g{flex:1}.key small{display:block}
+.key.on{border:1px solid var(--green);background:var(--oksoft)}.key.on .kc{background:var(--green);color:var(--on)}.key.next{border:2px solid var(--green)}
+.chiprow{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 14px}.tag{display:inline-block;border-radius:20px;padding:3px 11px;font-size:.85rem;font-weight:600;background:var(--paper);border:1px solid var(--line)}.tag.d{background:var(--green);color:var(--on);border-color:var(--green)}
+.good{border-left:4px solid var(--green)}
+[lang=en]{font-family:"Source Serif 4",Georgia,serif;word-break:normal;overflow-wrap:break-word}.o [lang=en],.btn[lang=en]{font-family:inherit}
+.pass[lang=en]{line-height:1.8;font-size:1.04rem}.pass.ko{font-family:"IBM Plex Sans KR",sans-serif;background:var(--soft);line-height:1.75;font-size:.95rem}
+.box{font-family:"Source Serif 4","Gowun Batang",Georgia,serif}
+.words{margin-top:12px;background:var(--soft);border-radius:8px;padding:10px 12px}.words>b{display:block;font-size:.9rem;margin-bottom:4px;color:var(--green)}.words>div{display:grid;gap:2px}
+.wd{display:flex;align-items:center;gap:8px;line-height:1.4}.wd b{font-weight:600}.wd>span{color:var(--sub);font-size:.94rem}
+.say{flex:none;width:40px;height:40px;border-radius:50%;display:inline-grid;place-items:center;font-size:1.05rem}.say:hover{background:var(--paper)}
+.drill .say{margin-top:10px;width:48px;height:48px;border:1px solid var(--line);font-size:1.3rem}.drill.sm{font-size:1.3rem;font-weight:600;padding:28px 12px;font-family:inherit}
+.les [lang=en]{font-size:1.02em}.tag.e{background:var(--oksoft);border-color:var(--green);color:var(--green)}
+</style></head><body><main id="app"></main>
+<nav id="nav"><button data-go="home">홈</button><button data-go="learn">배우기</button><button data-go="prac">한 문제씩</button><button data-go="mock">모의고사</button><button data-go="note">다시 잡기</button></nav>
+<script>
+// 영어 모의고사 3세트. 보기는 "선지|그 선지 해설", a = 정답 번호, w = "단어=뜻|..."
+// 지문은 교과서 내용을 바탕으로 새로 쓴 글이다.
+const PASS = {}, PASS_KO = {};
+
+PASS.w = `<p><b>Girl:</b> I’m reading a book about gray whales for my science report.</p>
+<p><b>Boy:</b> Oh, what did you find out?</p>
+<p><b>Girl:</b> Gray whales make one of the longest journeys of any animal. They swim more than 16,000 kilometers every year!</p>
+<p><b>Boy:</b> Wow! Why do they travel so far?</p>
+<p><b>Girl:</b> They go to warm water to give birth to their babies. Then they go back to cold water to find food.</p>
+<p><b>Boy:</b> Interesting. What else did you learn?</p>
+<p><b>Girl:</b> They don’t have any teeth.</p>
+<p><b>Boy:</b> <u>I can’t believe it!</u> Then how do they eat? I want to read that book, too.</p>`;
+PASS_KO.w = `<p>소녀: 과학 보고서 때문에 회색고래에 관한 책을 읽고 있어.<br>소년: 오, 뭘 알아냈어?<br>소녀: 회색고래는 동물 가운데 가장 긴 여행을 하는 편이야. 해마다 16,000킬로미터 넘게 헤엄쳐!<br>소년: 와! 왜 그렇게 멀리 이동해?<br>소녀: 따뜻한 바다로 가서 새끼를 낳아. 그다음 먹이를 찾으러 차가운 바다로 돌아가.<br>소년: 재미있다. 또 뭘 배웠어?<br>소녀: 고래는 이빨이 하나도 없어.<br>소년: <b>믿을 수 없어!</b> 그럼 어떻게 먹어? 나도 그 책 읽고 싶다.</p>`;
+
+PASS.d = `<p><b>Minho:</b> Your drawing is really nice, Yuna. You draw like a real artist.</p>
+<p><b>Yuna:</b> Thanks! I want to become a fashion designer. My dream is to open my own shop in London.</p>
+<p><b>Minho:</b> That sounds great.</p>
+<p><b>Yuna:</b> How about you, Minho? What do you want to be in the future?</p>
+<p><b>Minho:</b> I want to be an actor. I love being on stage.</p>
+<p><b>Yuna:</b> Cool! Maybe I can make clothes for your movies someday.</p>
+<p><b>Minho:</b> I’d love that! Let’s meet in London in 15 years.</p>`;
+PASS_KO.d = `<p>민호: 유나야, 그림 정말 멋지다. 진짜 화가처럼 그리네.<br>유나: 고마워! 나는 패션 디자이너가 되고 싶어. 내 꿈은 런던에 내 가게를 여는 거야.<br>민호: 멋지다.<br>유나: 너는 어때, 민호야? 나중에 뭐가 되고 싶어?<br>민호: 나는 배우가 되고 싶어. 무대에 서는 걸 정말 좋아해.<br>유나: 멋지다! 언젠가 내가 네 영화 의상을 만들 수도 있겠다.<br>민호: 그럼 좋지! 15년 뒤에 런던에서 만나자.</p>`;
+
+PASS.r1 = `<p><b>Why Do Animals Travel?</b></p>
+<p>Many animals leave their homes and travel for different reasons. Let’s learn about some of them.</p>
+<p><b>Fruit Bats in Zambia</b></p>
+<p>Every year from October to December, about ten million fruit bats fly to Kasanka National Park in Zambia. They come from all over Africa. Why do they visit the park? They go there to eat wild fruit. They are big eaters. In one night, a bat eats more than its own weight.</p>`;
+PASS_KO.r1 = `<p><b>동물들은 왜 이동할까?</b><br>많은 동물이 여러 가지 이유로 집을 떠나 이동한다. 그중 몇 가지를 알아보자.<br><b>잠비아의 과일박쥐</b><br>해마다 10월부터 12월까지 약 천만 마리의 과일박쥐가 잠비아의 카산카 국립공원으로 날아간다. 박쥐들은 아프리카 곳곳에서 온다. 왜 그 공원을 찾을까? 야생 과일을 먹으려고 그곳에 간다. 박쥐는 대식가이다. 하룻밤에 박쥐 한 마리가 자기 몸무게보다 더 많이 먹는다.</p>`;
+
+PASS.r2 = `<p><b>Red Crabs on Christmas Island</b></p>
+<p>Red crabs on Christmas Island usually live in the forest. But when the rainy season starts in October, millions of them march to the ocean to lay their eggs. During this period, crabs are everywhere, and the whole island looks red. To keep the crabs safe, people close some roads and build small bridges for them.</p>
+<p><b>Golden Jellyfish in Palau</b></p>
+<p>Jellyfish Lake in Palau is home to millions of golden jellyfish. Every day, the jellyfish move across the lake and then come back. Why? They follow the sun to get energy from it. In the morning, when the sun rises, they start to swim toward it. In the afternoon, they swim back and wait for the next morning.</p>`;
+PASS_KO.r2 = `<p><b>크리스마스섬의 홍게</b><br>크리스마스섬의 홍게는 보통 숲에 산다. 그런데 10월에 우기가 시작되면 수백만 마리가 알을 낳으려고 바다로 행진한다. 이 기간에는 게가 곳곳에 있어서 섬 전체가 붉게 보인다. 게를 안전하게 지키려고 사람들은 도로 몇 곳을 막고 게를 위한 작은 다리를 만든다.<br><b>팔라우의 황금해파리</b><br>팔라우의 해파리 호수는 수백만 마리 황금해파리의 서식지이다. 해파리는 매일 호수를 가로질러 갔다가 돌아온다. 왜일까? 해에게서 에너지를 얻으려고 해를 따라간다. 아침에 해가 뜨면 해파리는 해 쪽으로 헤엄치기 시작한다. 오후에는 헤엄쳐 돌아와 다음 날 아침을 기다린다.</p>`;
+
+PASS.f1 = `<p><b>Behind Movie Sounds</b></p>
+<p>When you watch a movie, what do you pay attention to? Most people pay attention to the story or the actors. But what about the sounds? I met Mia Park, a Foley artist, and asked her about her job.</p>
+<p><b>Q. What does a Foley artist do?</b></p>
+<p>I make sounds for movies. Real sounds are often not clear enough on screen. For example, real rain sounds too soft in a movie. So we make new rain sounds and add them to the scene.</p>
+<p><b>Q. How do you make sounds?</b></p>
+<p>I use everyday things in creative ways. I fry bacon to make the sound of rain. To make the sound of ice skating, I move scissors across a desk. And I hit two coconut shells together to make the sound of a horse walking.</p>`;
+PASS_KO.f1 = `<p><b>영화 소리의 뒷이야기</b><br>영화를 볼 때 무엇에 주의를 기울이나요? 대부분은 이야기나 배우에게 집중한다. 그런데 소리는 어떨까? 나는 폴리 아티스트인 박미아 씨를 만나 그녀의 일에 대해 물었다.<br><b>Q. 폴리 아티스트는 무슨 일을 하나요?</b><br>영화에 들어갈 소리를 만들어요. 실제 소리는 화면에서 충분히 또렷하지 않은 경우가 많아요. 예를 들어 진짜 빗소리는 영화에서 너무 작게 들려요. 그래서 빗소리를 새로 만들어 장면에 더해요.<br><b>Q. 소리는 어떻게 만드나요?</b><br>일상의 물건을 창의적으로 써요. 빗소리를 내려고 베이컨을 튀겨요. 스케이트 타는 소리를 내려고 가위를 책상 위에서 움직여요. 그리고 말이 걷는 소리를 내려고 코코넛 껍데기 두 개를 서로 부딪쳐요.</p>`;
+
+PASS.f2 = `<p><b>Q. What can we do to become a Foley artist?</b></p>
+<p>You can start by just playing with sounds. You don’t have to buy special tools. Try everyday objects first. Tap your desk with a pen, and then tap it with a spoon. The two sounds are different. You should pay more attention to the sounds around you. Then you will find new ways to make sounds.</p>
+<p><b>Q. Thank you for your time.</b></p>
+<p>My pleasure. Thank you for having me.</p>`;
+PASS_KO.f2 = `<p><b>Q. 폴리 아티스트가 되려면 무엇을 할 수 있나요?</b><br>그냥 소리를 가지고 노는 것부터 시작하면 돼요. 특별한 도구를 살 필요는 없어요. 먼저 일상의 물건으로 해 보세요. 펜으로 책상을 두드려 보고, 그다음 숟가락으로 두드려 보세요. 두 소리는 달라요. 주변의 소리에 더 주의를 기울여야 해요. 그러면 소리를 만드는 새로운 방법을 찾게 될 거예요.<br><b>Q. 시간 내 주셔서 고마워요.</b><br>천만에요. 불러 주셔서 고마워요.</p>`;
+
+const MOCKS = [];
+
+/* ───────── 1회 ───────── */
+MOCKS.push({ id:'m1', title:'모의고사 1회', sub:'작년 기출과 같은 순서로 몸풀기', qs:[
+ {id:'m1-1',t:'s10',q:'다음 영영 풀이가 옳지 <b>않은</b> 것은?',a:5,
+  o:['march: to walk with regular steps, often in a group|행진하다. 맞는 풀이.','protect: to keep someone or something safe|보호하다. 맞는 풀이.','various: of many different kinds|다양한. 맞는 풀이.','lay: to put an egg out of the body|(알을) 낳다. 맞는 풀이.','journey: a place where you live|journey는 ‘긴 여행, 여정’이다. 사는 곳은 home.'],
+  ex:'영영 풀이 문제는 단어 뜻을 먼저 한국어로 떠올리고, 풀이를 해석해서 비교해요.', w:'march=행진하다|protect=보호하다|various=다양한|lay eggs=알을 낳다|journey=여행, 여정|regular=규칙적인'},
+ {id:'m1-2',t:'s10',q:'다음 중 빈칸에 한 번도 쓰이지 <b>않는</b> 단어는?',box:'• Red crabs march _____ the ocean.<br>• During this _____, some roads are closed.<br>• The whole island looks _____.<br>• Foley artists use _____ objects.',a:5,
+  o:['toward|march toward the ocean, 바다 쪽으로 행진하다.','period|during this period, 이 기간 동안.','red|looks red, 붉게 보이다.','everyday|everyday objects, 일상의 물건.','birth|give birth to(낳다)로 쓰는 말. 이 빈칸에는 들어가지 않는다.'],
+  ex:'빈칸마다 앞뒤 단어와 짝을 지어 읽어요. march + toward, this + period.', w:'toward=~쪽으로|period=기간|everyday=일상의|object=물건|birth=탄생'},
+ {id:'m1-3',t:'s11',p:'w',q:'위 대화의 내용과 일치하는 것은?',a:2,
+  o:['The boy is reading a book about whales.|책을 읽는 사람은 소녀(Girl)이다.','Gray whales go to warm water to have babies.|‘새끼를 낳으려고 따뜻한 바다로 간다’. 대화와 같다.','Gray whales have small sharp teeth.|이빨이 하나도 없다고 했다.','The girl doesn’t want to lend the book.|그런 말은 없다.','Gray whales travel to find a partner.|먹이와 새끼 낳기 때문이다.'],
+  ex:'선지의 주어(boy/girl)부터 확인해요. 누가 책을 읽는지 바꿔 놓은 선지가 자주 나와요.', w:'science report=과학 보고서|find out=알아내다|give birth to=~을 낳다|lend=빌려주다|sharp=날카로운'},
+ {id:'m1-4',t:'s8',p:'w',q:'밑줄 친 <u>I can’t believe it!</u>과 바꿔 쓸 수 있는 것은?',a:1,
+  o:['Unbelievable!|믿을 수 없어! 같은 뜻의 놀람 표현.','I don’t know.|모르겠어.','That’s too bad.|그거 안됐다. 유감 표현.','I’m sorry to hear that.|그 말을 들으니 유감이야.','Don’t worry.|걱정하지 마.'],
+  ex:'놀람 표현: <b>I can’t believe it! = Unbelievable! = Really? That’s amazing!</b> 철자는 un + believ + able.', w:'believe=믿다|unbelievable=믿을 수 없는|worry=걱정하다'},
+ {id:'m1-5',t:'s12',p:'d',q:'위 대화를 읽고 답할 수 <b>없는</b> 질문은?',a:5,
+  o:['What does Yuna want to be?|패션 디자이너.','Where does Yuna want to open her shop?|런던.','Why does Minho want to be an actor?|무대에 서는 걸 좋아해서.','What does Minho want to be?|배우.','When did Yuna start drawing?|언제 그림을 시작했는지는 나오지 않는다.'],
+  ex:'답할 수 없는 질문은 <b>숫자, 시간, 이유</b>를 묻는 선지에서 자주 나와요. 대화에서 근거를 손가락으로 짚어 봐요.', w:'fashion designer=패션 디자이너|actor=배우|on stage=무대 위에서|future=미래|start=시작하다'},
+ {id:'m1-6',t:'s4',q:'(A), (B), (C)에 들어갈 말로 가장 적절한 것은?',box:'(A) I hope [see / to see] you again.<br>(B) His plan is [travel / to travel] around Korea.<br>(C) She enjoys [draw / drawing] pictures.',a:2,
+  o:['see – travel – draw|동사 뒤, be동사 뒤에 동사원형이 바로 올 수 없다.','to see – to travel – drawing|hope + to부정사, is + to부정사(보어), enjoy + 동명사.','to see – travel – drawing|(B) is 뒤에는 to travel.','see – to travel – drawing|(A) hope 뒤에는 to see.','to see – to travel – draw|(C) enjoy 뒤에는 -ing.'],
+  ex:'hope, want, plan, decide + <b>to</b> / enjoy, finish + <b>-ing</b>. ‘~하는 것’ 자리에 to부정사가 와요.', w:'hope=바라다|plan=계획|travel around=여기저기 여행하다|enjoy=즐기다|draw=그리다'},
+ {id:'m1-7',t:'s11',p:'r1',q:'윗글의 밑줄 표현을 해석한 것으로 옳지 <b>않은</b> 것은?',a:3,
+  o:['Let’s learn about some of them.: 그것들 중 몇 가지를 알아보자.|맞다.','from October to December: 10월부터 12월까지|맞다.','from all over Africa: 아프리카 위에서|all over는 ‘곳곳에서, 전역에서’. 아프리카 전역에서.','They are big eaters.: 그들은 대식가이다.|맞다.','in one night: 하룻밤에|맞다.'],
+  ex:'all over = 온 사방에, 곳곳에. ‘위에서(over)’라고 한 글자씩 해석하면 함정에 걸려요.', w:'reason=이유|all over=곳곳에, 전역에|big eater=대식가|weight=무게|wild fruit=야생 과일'},
+ {id:'m1-8',t:'s4',p:'r1',q:'윗글의 <u>They go there to eat wild fruit.</u>의 to eat과 같은 용법이 <b>아닌</b> 것은?',a:2,
+  o:['I got up early to catch the bus.|버스를 타려고. 목적.','She wants to be a vet.|want의 목적어, ‘되는 것’. 명사적 용법!','He saved money to buy a bike.|자전거를 사려고. 목적.','We met at the park to play soccer.|축구를 하려고. 목적.','They went to the library to study.|공부하려고. 목적.'],
+  ex:'to를 가리고 앞만 읽어요. “She wants.”는 문장이 덜 끝났죠? 그래서 to be는 want의 목적어(~하는 것)예요.', w:'catch=잡다, (버스를) 타다|vet=수의사|save money=돈을 모으다|library=도서관'},
+ {id:'m1-9',t:'s11',p:'r2',q:'윗글을 읽고 홍게를 위해 사람들이 한 일을 <b>모두</b> 고르면?',box:'a. 도로를 막았다.<br>b. 먹이를 주었다.<br>c. 작은 다리를 만들었다.<br>d. 안내 표지판을 세웠다.<br>e. 게를 바다로 옮겨 주었다.',a:2,
+  o:['a, b|먹이를 주었다는 말은 없다.','a, c|close some roads, build small bridges.','b, c|b는 없다.','a, c, d|표지판 이야기는 없다.','c, d, e|d, e는 없다.'],
+  ex:'‘모두 고르기’는 본문 문장을 하나씩 짚어서 ⭕ ✕를 적어요. 그럴듯한 말(먹이, 표지판)에 속지 않기!', w:'close a road=도로를 막다|build=짓다, 만들다|bridge=다리|safe=안전한'},
+ {id:'m1-10',t:'s11',p:'r2',q:'다음 질문에 대한 답으로 가장 적절한 것은?',box:'Why do golden jellyfish move across the lake every day?',a:3,
+  o:['To find a partner|짝을 찾으려고. 본문에 없다.','To lay eggs|알을 낳는 건 홍게 이야기.','To get energy from the sun|해에게서 에너지를 얻으려고. 정답.','To hide from enemies|적에게서 숨으려고. 없다.','To eat small fish|작은 물고기를 먹으려고. 없다.'],
+  ex:'Why 질문에는 <b>To + 동사원형</b>으로 답할 수 있어요. 본문의 “to get energy from it”을 찾아요.', w:'move across=가로질러 이동하다|energy=에너지|hide=숨다|enemy=적|partner=짝'},
+ {id:'m1-11',t:'s4',p:'r2',q:'윗글의 표현에 대한 설명으로 옳지 <b>않은</b> 것은?',a:5,
+  o:['the rainy season: ‘우기’로 해석한다.|맞다.','to lay their eggs: ‘알을 낳기 위해’로 해석한다.|맞다. 목적.','looks red: ‘붉게 보인다’로 해석한다.|맞다.','They follow the sun to get energy from it.의 it: the sun을 가리킨다.|맞다.','start to swim: ‘수영하기 위해’라는 목적의 뜻이다.|start의 목적어. ‘수영하는 것을 시작하다’, 명사적 용법.'],
+  ex:'start, begin, want, like 뒤의 to부정사는 ‘~하는 것’이에요. 작년 기출 11번에도 이 자리가 나왔어요.', w:'rainy season=우기|look red=붉게 보이다|rise=(해가) 뜨다|start=시작하다'},
+ {id:'m1-12',t:'s11',p:'r2',q:'윗글의 내용과 일치하지 <b>않는</b> 것은?',a:4,
+  o:['홍게는 평소에 숲에 산다.|usually live in the forest.','홍게는 10월에 우기가 시작되면 바다로 간다.|맞다.','사람들은 홍게를 위해 작은 다리를 만든다.|맞다.','황금해파리는 일주일에 한 번 호수를 건넌다.|Every day, 매일이다.','황금해파리는 오후에 돌아와 다음 날 아침을 기다린다.|맞다.'],
+  ex:'횟수, 날짜, 장소처럼 <b>숫자로 바꿀 수 있는 말</b>을 살짝 바꾼 선지가 많아요.', w:'usually=보통|every day=매일|once a week=일주일에 한 번|wait for=~을 기다리다'},
+ {id:'m1-13',t:'s12',p:'f1',q:'윗글을 읽고 답할 수 <b>없는</b> 질문은?',a:4,
+  o:['What does a Foley artist do?|영화 소리를 만든다.','How does Mia make the sound of rain?|베이컨을 튀긴다.','What does Mia use to make horse sounds?|코코넛 껍데기.','How long has Mia worked as a Foley artist?|일한 기간은 나오지 않는다.','Why do Foley artists make new rain sounds?|진짜 빗소리가 너무 작아서.'],
+  ex:'How long, When 같은 질문은 본문에 숫자가 있는지 먼저 봐요. 작년 기출 13번도 ‘언제 되었나’가 답이었어요.', w:'Foley artist=폴리 아티스트(효과음 제작자)|fry=튀기다|coconut shell=코코넛 껍데기|How long=얼마나 오래'},
+ {id:'m1-14',t:'s12',q:'(A), (B), (C)에 들어갈 말로 가장 적절한 것은?',box:'(A) You should pay attention [for / to] the teacher.<br>(B) Real rain sounds too [loud / soft] in movies, so Foley artists make new rain sounds.<br>(C) [Make / To make] a horse sound, she hits two coconut shells.',a:2,
+  o:['for – loud – Make|pay attention to가 한 덩어리.','to – soft – To make|pay attention to, 너무 작아서 새로 만듦, 목적의 To make.','to – loud – To make|너무 크면 새로 만들 이유가 없다.','for – soft – Make|(A), (C) 모두 틀림.','to – soft – Make|문장 앞 ‘~하려고’는 To make.'],
+  ex:'문장 맨 앞의 동사원형은 명령문이 돼요. 뒤에 콤마와 문장이 또 있으면 <b>To + 동사원형(~하려고)</b>.', w:'pay attention to=~에 주의를 기울이다|loud=시끄러운|soft=(소리가) 작은|hit=치다'},
+ {id:'m1-15',t:'s12',p:'f2',q:'윗글의 표현에 대한 설명으로 옳지 <b>않은</b> 것은?',a:4,
+  o:['just: ‘그냥’으로 해석한다.|맞다.','You don’t have to buy: ‘살 필요가 없다’로 해석한다.|맞다.','everyday objects: ‘일상의 물건들’로 해석한다.|맞다.','different: ‘the same’과 바꿔 쓸 수 있다.|the same은 ‘같은’. 반대말이다.','to make sounds: new ways를 꾸며 ‘소리를 만드는’으로 해석한다.|맞다. 형용사적 용법.'],
+  ex:'different ↔ the same. 바꿔 쓸 수 있는지 물으면 <b>뜻이 같은지</b>만 봐요.', w:'just=그냥|tool=도구|object=물건|tap=톡톡 두드리다|different=다른|the same=같은'},
+ {id:'m1-16',t:'s12',q:'다음 우리말을 영어로 가장 알맞게 옮긴 것은?',box:'당신은 주변의 소리에 더 주의를 기울여야 해요.',a:1,
+  o:['You should pay more attention to the sounds around you.|should + pay + more attention + to + 대상.','You should pay the sounds around you more attention to.|to 뒤에 대상이 와야 한다.','You should pay to more attention the sounds around you.|to의 위치가 틀렸다.','You pay more attention to you should the sounds around.|should가 엉뚱한 곳에 있다.','You should more attention pay to the sounds around you.|동사 pay가 should 바로 뒤에 와야 한다.'],
+  ex:'덩어리로 외워요. <b>pay (more) attention to + 대상</b>. 주어 + 조동사 + 동사원형 순서.', w:'should=~해야 한다|pay attention to=~에 주의를 기울이다|around=주변의'},
+ {id:'m1-17',t:'s5',q:'다음 중 어법상 옳지 <b>않은</b> 것은?',a:4,
+  o:['The game was canceled because of the rain.|because of + 명사. 맞다.','Because the bus was late, I missed the class.|because + 주어 + 동사. 맞다.','The park was closed because of the strong wind.|맞다.','She stayed home because of she had a cold.|뒤에 주어+동사(she had)가 오니 because.','Because the movie was boring, I fell asleep.|맞다.'],
+  ex:'because 뒤를 봐요. <b>주어+동사</b>가 있으면 because, <b>명사만</b> 있으면 because of.', w:'cancel=취소하다|strong wind=강풍|have a cold=감기에 걸리다|boring=지루한|fall asleep=잠들다'},
+ {id:'m1-18',t:'s1',q:'빈칸에 들어갈 말로 가장 알맞은 것은?',box:'You _____ run in the hallway. It’s dangerous.',a:4,
+  o:['must|위험한데 ‘꼭 뛰어야 한다’는 어색하다.','have to|‘뛰어야 한다’. 어색하다.','don’t have to|‘뛸 필요가 없다’. 위험해서 금지하는 말이 아니다.','must not|‘뛰면 안 된다’. 금지.','has to|주어 You에는 have to. 뜻도 어색하다.'],
+  ex:'It’s dangerous(위험해) → <b>금지</b> → must not.', w:'hallway=복도|dangerous=위험한|run=뛰다'},
+ {id:'m1-19',t:'s1',q:'빈칸에 들어갈 말로 가장 알맞은 것은?',box:'Tomorrow is a holiday. You _____ get up early. You can sleep more.',a:5,
+  o:['must|‘꼭 일찍 일어나야 한다’. 뒤 문장과 맞지 않는다.','have to|위와 같다.','should|위와 같다.','must not|‘일어나면 안 된다’. 금지할 일은 아니다.','don’t have to|‘일찍 일어날 필요가 없다’. 더 자도 된다.'],
+  ex:'You can sleep more(더 자도 돼) → <b>필요 없음</b> → don’t have to.', w:'holiday=휴일|get up=일어나다|sleep more=더 자다'},
+ {id:'m1-20',t:'s4',q:'<보기>의 밑줄 친 to부정사와 같은 용법으로 쓰인 문장을 <b>모두</b> 고르면?',box:'I went to the bakery <u>to buy</u> some bread.<br><br>a. She studies hard to pass the test.<br>b. To swim in the sea is fun.<br>c. I want to visit Paris.<br>d. He turned on the light to read a book.<br>e. We ran fast to catch the bus.',a:4,
+  o:['a, c|c는 want의 목적어(명사적).','a, d|e도 목적이다.','b, d|b는 주어(명사적).','a, d, e|모두 ‘~하려고’.','c, d, e|c는 명사적.'],
+  ex:'<보기>는 ‘빵을 사려고’, 목적이에요. a 통과하려고, d 읽으려고, e 타려고.', w:'bakery=빵집|pass=통과하다|turn on=켜다|catch=(버스를) 타다'},
+ {id:'m1-21',t:'s4',q:'밑줄 친 to부정사의 쓰임이 나머지와 <b>다른</b> 것은?',a:3,
+  o:['I was glad <u>to see</u> you again.|만나서 기뻤다. 감정의 원인.','She was sad <u>to hear</u> the news.|들어서 슬펐다. 감정의 원인.','He was smart <u>to solve</u> the puzzle.|퍼즐을 풀다니 똑똑했다. 판단의 근거.','We were surprised <u>to meet</u> him there.|만나서 놀랐다. 감정의 원인.','They were happy <u>to win</u> the game.|이겨서 기뻤다. 감정의 원인.'],
+  ex:'glad, sad, surprised, happy처럼 <b>감정</b> 뒤의 to는 ‘~해서’. smart, foolish처럼 <b>판단</b> 뒤의 to는 ‘~하다니’.', w:'glad=기쁜|surprised=놀란|smart=똑똑한|solve=풀다|puzzle=퍼즐'},
+ {id:'m1-22',t:'s7',q:'밑줄 친 when의 쓰임이 같은 것끼리 묶은 것은?',box:'a. <u>When</u> I am tired, I go to bed early.<br>b. Do you know <u>when</u> the class starts?<br>c. I was happy <u>when</u> I got the letter.<br>d. <u>When</u> is your birthday?<br>e. Call me <u>when</u> you get home.',a:2,
+  o:['a, b, d|b, d는 ‘언제’.','a, c, e|모두 ‘~할 때’, 접속사.','b, d, e|e는 ‘~할 때’.','a, c, d|d는 ‘언제’.','b, c, e|섞였다.'],
+  ex:'‘언제’로 해석되면 의문사, ‘~할 때’로 해석되면 접속사. 이건 이미 잘하는 부분이에요!', w:'tired=피곤한|letter=편지|birthday=생일|get home=집에 도착하다'},
+ {id:'m1-23',t:'s7',q:'다음 문장을 영작한 것으로 가장 알맞은 것은?',box:'나는 어렸을 때 매일 공원에서 놀았다.',a:4,
+  o:['When I am young, I play in the park every day.|과거 이야기인데 현재형.','When I am young, I played in the park every day.|when절도 과거로.','When I was young, I play in the park every day.|주절도 과거로.','When I was young, I played in the park every day.|둘 다 과거. 정답.','When I will be young, I played in the park every day.|when절에 will을 쓰지 않는다.'],
+  ex:'when절 현재형 규칙은 <b>미래</b> 이야기일 때만! 과거 이야기는 when절도 주절도 과거예요.', w:'young=어린|play=놀다|every day=매일'},
+ {id:'m1-24',t:'s2',essay:true,q:'밑줄 친 부분을 <조건>에 맞게 영작하시오.',box:'Last night, <u>나는 시험공부를 해야 했기 때문에 늦게까지 깨어 있었다</u>. So this morning I was very tired.',
+  cond:['12단어로 된 한 문장으로 쓸 것.','접속사 because를 쓸 것.','stay up과 have to를 알맞은 시제로 바꾸어 쓸 것.'],
+  model:'I stayed up late because I had to study for the test.',
+  chk:[['because로 두 내용을 이었다',1,'because'],['have to를 과거형 had to로 썼다',1,'had to'],['stay up을 과거형 stayed up으로 썼다',1,'stayed up'],['12단어 한 문장으로 썼다',1,'^\\S+(\\s+\\S+){11}$']],
+  ex:'Last night(어젯밤) → 과거! <b>stayed up, had to</b>. 작년 서술형과 같은 틀이에요. 다 쓰고 단어 수를 손가락으로 세요.', w:'stay up=늦게까지 깨어 있다|have to=~해야 한다|study for the test=시험공부를 하다|tired=피곤한'},
+]});
+
+/* ───────── 2회 ───────── */
+MOCKS.push({ id:'m2', title:'모의고사 2회', sub:'바꿔 쓰기와 형태 바꾸기 집중', qs:[
+ {id:'m2-1',t:'s10',q:'다음 영영 풀이가 옳지 <b>않은</b> 것은?',a:3,
+  o:['follow: to go after someone or something|따라가다. 맞다.','rise: to go up|오르다, (해가) 뜨다. 맞다.','actual: not real; only in your mind|actual은 ‘실제의’(= real). 반대로 풀이했다.','forest: a large area with many trees|숲. 맞다.','creative: good at making new things|창의적인. 맞다.'],
+  ex:'actual = real. 짝으로 외워 두면 영영 풀이와 단어 관계 문제를 함께 잡아요.', w:'follow=따라가다|rise=오르다, 뜨다|forest=숲|actual=실제의|creative=창의적인'},
+ {id:'m2-2',t:'s10',q:'다음 중 짝지어진 단어의 관계가 나머지와 <b>다른</b> 것은?',a:3,
+  o:['begin – start|시작하다. 같은 뜻.','actual – real|실제의. 같은 뜻.','rise – set|(해가) 뜨다 ↔ 지다. 반대 뜻.','various – different|다양한. 같은 뜻.','whole – entire|전체의. 같은 뜻.'],
+  ex:'단어 관계 문제는 같은 뜻(=)인지 반대 뜻(↔)인지 옆에 기호를 써요. 학원 모의고사에서는 begin – finish가 반대말로 나왔어요.', w:'begin=시작하다|actual=실제의|various=다양한|rise=(해가) 뜨다|set=(해가) 지다|whole=전체의'},
+ {id:'m2-3',t:'s11',p:'w',q:'위 대화 다음에 이어질 소녀의 말로 가장 알맞은 내용은?',a:1,
+  o:['How gray whales eat without teeth|소년이 “어떻게 먹어?”라고 물었다.','Other animals that travel far|흐름에 맞지 않는다.','The size of gray whales|묻지 않았다.','The boy’s science homework|관계없다.','The countries gray whales live in|관계없다.'],
+  ex:'대화의 <b>마지막 질문</b>이 다음 내용을 알려 줘요. “Then how do they eat?”', w:'without=~없이|size=크기|homework=숙제|country=나라'},
+ {id:'m2-4',t:'s8',p:'w',q:'위 대화의 <u>Why do they travel so far?</u>와 바꿔 쓸 수 <b>없는</b> 것은?',a:2,
+  o:['What is the reason they travel so far?|이유가 뭐야? 같은 뜻.','Why don’t they travel so far?|‘왜 멀리 이동하지 않아?’ 뜻이 반대다.','For what reason do they travel so far?|무슨 이유로? 같은 뜻.','Tell me why they travel so far.|왜 그런지 말해 줘. 같은 뜻.','Do you know why they travel so far?|왜 그런지 알아? 같은 뜻.'],
+  ex:'Why don’t ~?는 이유 묻기와 다른 말이에요. Why don’t you ~?는 ‘~하는 게 어때?’ 제안 표현이기도 해요.', w:'reason=이유|far=멀리|Tell me=나에게 말해 줘'},
+ {id:'m2-5',t:'s12',p:'d',q:'위 대화의 내용과 일치하는 것은?',a:3,
+  o:['Minho drew a picture.|그림을 그린 사람은 유나.','Yuna wants to open a shop in Paris.|런던이다.','Minho likes being on stage.|I love being on stage. 맞다.','Yuna wants to be an actor.|배우는 민호의 꿈.','They will meet in London in 10 years.|15년 뒤다.'],
+  ex:'두 사람 대화는 <b>누가 무엇을</b>을 표로 정리해요. 유나: 디자이너, 런던 가게 / 민호: 배우, 무대.', w:'drawing=그림|drew=그렸다(draw의 과거)|open a shop=가게를 열다|on stage=무대 위에서'},
+ {id:'m2-6',t:'s4',p:'d',q:'위 대화의 <u>I want to become</u>의 to become과 쓰임이 같은 것은?',a:3,
+  o:['She went out to buy milk.|사려고. 목적.','He was happy to see me.|만나서. 감정의 원인.','I like to watch movies.|like의 목적어, ‘보는 것’. 명사적.','We got up early to see the sunrise.|보려고. 목적.','I use a pen to write letters.|쓰려고. 목적.'],
+  ex:'want, like, hope 뒤의 to부정사는 모두 ‘~하는 것’이에요.', w:'become=~이 되다|sunrise=일출|write=쓰다|letter=편지'},
+ {id:'m2-7',t:'s11',p:'r1',q:'윗글의 내용과 일치하는 것은?',a:1,
+  o:['과일박쥐는 아프리카 여러 곳에서 온다.|from all over Africa.','과일박쥐는 1년 내내 공원에 머문다.|10월부터 12월까지 온다.','과일박쥐는 곤충을 먹으러 간다.|야생 과일이다.','박쥐는 하룻밤에 자기 몸무게의 절반을 먹는다.|몸무게보다 더 많이 먹는다.','과일박쥐는 6월에 이동한다.|10월부터 12월.'],
+  ex:'more than its own weight = 자기 몸무게<b>보다 더 많이</b>.', w:'all over=곳곳에|insect=곤충|half=절반|weight=무게'},
+ {id:'m2-8',t:'s11',p:'r1',q:'윗글의 <u>They go there to eat wild fruit.</u>에서 there가 가리키는 것은?',a:5,
+  o:['Africa|박쥐가 떠나온 곳.','Christmas Island|홍게가 사는 섬.','their homes|떠나는 곳.','the night sky|관계없다.','Kasanka National Park|박쥐가 찾아가는 공원.'],
+  ex:'there, it, they 같은 말은 바로 <b>앞 문장</b>에서 찾아요. “Why do they visit the park?”', w:'there=그곳에|visit=방문하다|national park=국립공원'},
+ {id:'m2-9',t:'s9',q:'(A), (B), (C)에 들어갈 말로 가장 적절한 것은?',box:'A red crab (A)[live / lives] in the forest.<br>In October, red crabs (B)[march / marches] to the ocean.<br>The whole island (C)[turn / turns] red.',a:3,
+  o:['live – march – turn|(A)는 a red crab 한 마리, (C)는 island 하나.','lives – marches – turns|(B) red crabs는 여러 마리.','lives – march – turns|한 마리 lives, 여러 마리 march, 섬 하나 turns.','live – marches – turn|모두 반대.','lives – march – turn|(C) island는 하나.'],
+  ex:'동사에 s를 붙일지는 <b>주어가 하나인지</b>로 정해요. 문제집에서 rises, is, does를 빠뜨린 적이 있어요.', w:'live=살다|march=행진하다|whole=전체의|turn red=붉게 변하다'},
+ {id:'m2-10',t:'s11',p:'r2',q:'다음 질문에 대한 답으로 가장 적절한 것은?',box:'When do red crabs march to the ocean?',a:2,
+  o:['When the dry season starts|건기가 아니라 우기.','When the rainy season starts in October|맞다.','Every morning|해파리 이야기와 섞었다.','When people build bridges|사람들이 하는 일.','When the sun sets|관계없다.'],
+  ex:'When 질문 → 본문에서 when, in + 달 이름을 찾아요.', w:'dry season=건기|rainy season=우기|sun sets=해가 지다'},
+ {id:'m2-11',t:'s4',q:'밑줄 친 to부정사의 쓰임이 나머지와 <b>다른</b> 것은?',a:2,
+  o:['Red crabs march to the ocean <u>to lay</u> their eggs.|낳으려고. 목적.','They start <u>to swim</u> toward the sun.|start의 목적어. 명사적.','<u>To keep</u> the crabs safe, people close some roads.|지키려고. 문장 앞이어도 목적.','They follow the sun <u>to get</u> energy.|얻으려고. 목적.','People build bridges <u>to protect</u> the crabs.|보호하려고. 목적.'],
+  ex:'문장 앞의 To keep ~, 뒤에 콤마와 문장이 또 있죠? 그러면 ‘~하려고’예요.', w:'lay eggs=알을 낳다|keep ~ safe=~을 안전하게 지키다|protect=보호하다'},
+ {id:'m2-12',t:'s11',p:'r2',q:'황금해파리에 대한 내용으로 알맞은 것은?',a:5,
+  o:['밤에만 움직인다.|아침에 출발해 오후에 돌아온다.','바다로 알을 낳으러 간다.|홍게 이야기.','일주일에 한 번 호수를 건넌다.|매일이다.','오전에는 쉬고 오후에만 헤엄친다.|아침부터 헤엄친다.','해를 따라 이동한다.|They follow the sun.'],
+  ex:'홍게(숲 → 바다, 알)와 해파리(호수, 해, 에너지)를 섞은 선지를 조심해요.', w:'lake=호수|follow=따라가다|rest=쉬다'},
+ {id:'m2-13',t:'s12',p:'f1',q:'윗글에서 소리를 만드는 방법을 연결한 것으로 옳지 <b>않은</b> 것은?',a:4,
+  o:['빗소리 – 베이컨 튀기기|맞다.','스케이트 소리 – 가위를 책상 위에서 움직이기|맞다.','말이 걷는 소리 – 코코넛 껍데기 부딪치기|맞다.','스케이트 소리 – 얼음을 숟가락으로 긁기|가위를 쓴다.','빗소리를 새로 만드는 이유 – 실제 빗소리가 너무 작아서|맞다.'],
+  ex:'소리 – 물건 짝을 표로 외워요. 비 = 베이컨, 스케이트 = 가위, 말 = 코코넛.', w:'scissors=가위|ice skating=스케이트 타기|scratch=긁다|spoon=숟가락'},
+ {id:'m2-14',t:'s12',p:'f1',q:'윗글의 <u>Real sounds are often not clear enough on screen.</u>을 해석한 것으로 알맞은 것은?',a:1,
+  o:['실제 소리는 화면에서 충분히 또렷하지 않은 경우가 많다.|not clear enough = 충분히 또렷하지 않은.','실제 소리는 화면에서 너무 크다.|clear는 ‘또렷한’.','실제 소리는 언제나 또렷하다.|often not, ‘자주 ~않다’.','화면은 소리보다 중요하다.|없는 내용.','실제 소리를 쓰면 안 된다.|없는 내용.'],
+  ex:'형용사 + enough = <b>충분히 ~한</b>. clear enough = 충분히 또렷한.', w:'real=실제의|clear=또렷한|enough=충분히|screen=화면|often=자주'},
+ {id:'m2-15',t:'s1',p:'f2',q:'윗글의 <u>You don’t have to buy special tools.</u>와 뜻이 같은 것은?',a:2,
+  o:['You must not buy special tools.|사면 안 된다. 금지.','You need not buy special tools.|살 필요가 없다. 같은 뜻.','You should buy special tools.|사야 한다.','You have to buy special tools.|사야 한다.','You may not buy special tools.|사면 안 될 수도 있다.'],
+  ex:'<b>don’t have to = need not = don’t need to</b> (필요 없음). must not, may not, ought not to는 금지 쪽이에요. 문제집에서 한 번 놓친 곳!', w:'special=특별한|tool=도구|need not=~할 필요가 없다|must not=~하면 안 된다'},
+ {id:'m2-16',t:'s12',p:'f2',q:'윗글에서 폴리 아티스트가 되려는 사람에게 한 조언으로 알맞은 것은?',a:1,
+  o:['주변 소리에 더 주의를 기울인다.|You should pay more attention ~.','비싼 장비부터 산다.|특별한 도구를 살 필요 없다고 했다.','영화를 많이 본다.|없다.','혼자 연습하지 않는다.|없다.','펜과 숟가락 소리가 같다는 것을 안다.|다르다고 했다.'],
+  ex:'should, have to 문장이 조언의 핵심이에요. 본문에서 조동사에 밑줄을 그어요.', w:'advice=조언|expensive=비싼|pay attention=주의를 기울이다'},
+ {id:'m2-17',t:'s5',q:'다음 문장과 뜻이 같은 것은?',box:'Because of the heavy rain, we stayed home.',a:4,
+  o:['Because the heavy rain, we stayed home.|because 뒤에는 주어+동사가 와야 한다.','Because of it rained heavily, we stayed home.|of 뒤에 문장은 못 온다.','Because of rain heavily, we stayed home.|어순이 틀렸다.','Because it rained heavily, we stayed home.|because + 주어(it) + 동사(rained).','Because heavy, it rained, we stayed home.|문장이 엉망이다.'],
+  ex:'because of + <b>명사</b>(the heavy rain) ↔ because + <b>주어+동사</b>(it rained heavily). 문제집 서술형에서 놓친 전환이에요.', w:'heavy rain=폭우|heavily=심하게, 많이|stay home=집에 있다'},
+ {id:'m2-18',t:'s2',q:'다음 중 어법상 옳은 것은?',a:1,
+  o:['Do you have to go to the library?|맞다.','She have to clean her room.|She → has to.','He don’t have to come.|He → doesn’t have to.','Does she has to go now?|Does 뒤에는 have.','They has to wait.|They → have to.'],
+  ex:'has to는 긍정문에서만! 부정문 doesn’t <b>have</b> to, 의문문 Does ~ <b>have</b> to?', w:'clean=청소하다|library=도서관|wait=기다리다'},
+ {id:'m2-19',t:'s2',q:'빈칸에 들어갈 말로 가장 알맞은 것은?',box:'I couldn’t play games yesterday. I _____ finish my homework.',a:4,
+  o:['have to|어제 일이다.','has to|주어 I, 그리고 어제 일.','must not|‘끝내면 안 됐다’는 어색하다.','had to|have to의 과거형.','don’t have to|과거도 아니고 뜻도 어색하다.'],
+  ex:'yesterday, last night → <b>had to</b>. 주어가 누구든 과거는 had to 하나예요.', w:'yesterday=어제|finish=끝내다|homework=숙제'},
+ {id:'m2-20',t:'s4',q:'밑줄 친 to부정사가 ‘~하기 위해’의 뜻으로 쓰인 것을 <b>모두</b> 고르면?',box:'a. <u>To learn</u> English, she watches movies.<br>b. <u>To learn</u> English is fun.<br>c. I hope <u>to see</u> you soon.<br>d. He went to the store <u>to buy</u> eggs.<br>e. My plan is <u>to visit</u> my aunt.',a:4,
+  o:['b, c|둘 다 명사적.','a, b, d|b는 주어.','c, e|둘 다 명사적.','a, d|a 배우려고, d 사려고.','a, d, e|e는 보어(명사적).'],
+  ex:'a와 b는 똑같이 To learn English로 시작해요. 뒤에 콤마와 주어(she)가 오면 목적, 바로 is가 오면 주어예요.', w:'learn=배우다|hope=바라다|store=가게|plan=계획|aunt=이모, 고모'},
+ {id:'m2-21',t:'s4',q:'밑줄 친 부분이 감정의 원인을 나타내는 것은?',a:2,
+  o:['He must be rich <u>to buy</u> that car.|저 차를 사다니. 판단의 근거.','I was surprised <u>to hear</u> the news.|들어서 놀랐다. 감정의 원인.','She went to Italy <u>to study</u> music.|공부하려고. 목적.','I want <u>to be</u> a cook.|되는 것. 명사적.','We practiced hard <u>to win</u>.|이기려고. 목적.'],
+  ex:'감정 형용사(surprised, happy, sad, sorry) 바로 뒤의 to → ‘~해서’.', w:'surprised=놀란|rich=부유한|cook=요리사|practice=연습하다'},
+ {id:'m2-22',t:'s7',q:'밑줄 친 when의 쓰임이 나머지와 <b>다른</b> 것은?',a:4,
+  o:['<u>When</u> I was ten, I lived in Busan.|~할 때. 접속사.','Turn off the light <u>when</u> you leave.|~할 때.','She smiles <u>when</u> she is happy.|~할 때.','I can’t remember <u>when</u> the party is.|언제 파티인지. 의문사(간접의문).','<u>When</u> it snows, we make a snowman.|~할 때.'],
+  ex:'remember, know, tell me 뒤의 when은 대부분 ‘언제’예요.', w:'remember=기억하다|turn off=끄다|leave=떠나다|snowman=눈사람'},
+ {id:'m2-23',t:'s7',q:'다음 중 어법상 옳은 것은?',a:5,
+  o:['When I will finish my homework, I will watch TV.|when절에는 will 대신 현재형 finish.','When I go to bed last night, I was tired.|last night → went.','When she heard the news, she is sad.|주절도 과거 was.','When I grow up, I am wanting to be a vet.|want는 진행형으로 쓰지 않는다.','I’ll call you when I get home.|미래 이야기, when절은 현재형. 맞다.'],
+  ex:'미래 → when절 현재형. 과거 → 둘 다 과거. 문제집에서 과거 문장까지 현재로 바꾼 적이 있어요.', w:'finish=끝내다|get home=집에 도착하다|grow up=자라다|vet=수의사'},
+ {id:'m2-24',t:'s5',essay:true,q:'<보기>의 두 문장을 <조건>에 맞게 한 문장으로 쓰시오.',box:'I missed the bus. So I had to walk to school.',
+  cond:['접속사 because를 쓸 것.','have to를 알맞은 시제로 쓸 것.','11단어로 된 한 문장으로 쓸 것.'],
+  model:'I had to walk to school because I missed the bus.',
+  chk:[['because 뒤에 이유(I missed the bus)를 썼다',2,'because I missed the bus'],['had to walk to school로 시제를 지켰다',1,'had to walk to school'],['11단어 한 문장으로 썼다',1,'^\\S+(\\s+\\S+){10}$']],
+  ex:'so(그래서) 앞이 이유, 뒤가 결과예요. because는 <b>이유 앞</b>에 붙여요. Because I missed the bus, I had to walk to school.도 정답.', w:'miss the bus=버스를 놓치다|walk to school=걸어서 학교에 가다|so=그래서'},
+]});
+
+/* ───────── 3회 ───────── */
+MOCKS.push({ id:'m3', title:'모의고사 3회', sub:'함정이 가장 많은 실전 세트', qs:[
+ {id:'m3-1',t:'s10',q:'다음 영영 풀이가 옳은 것은?',a:3,
+  o:['hide: to show something to others|숨기다는 보여 주는 것의 반대.','period: a short sound|기간이다.','close: very near|close(형용사) = 가까운. 맞다.','energy: a kind of food|에너지(힘).','toward: away from something|~쪽으로. 반대 뜻.'],
+  ex:'close는 두 가지 뜻! 동사 ‘닫다’, 형용사 ‘가까운’.', w:'hide=숨기다, 숨다|close=가까운; 닫다|period=기간|energy=에너지|toward=~쪽으로'},
+ {id:'m3-2',t:'s10',q:'밑줄 친 close가 <보기>와 같은 뜻으로 쓰인 것은?',box:'People <u>close</u> some roads for the crabs.',a:3,
+  o:['My house is <u>close</u> to the school.|가까운.','We are <u>close</u> friends.|친한.','The shop <u>closes</u> at 9 o’clock.|닫다. 같은 뜻.','Don’t stand too <u>close</u>.|가까이.','The station is <u>close</u> to the park.|가까운.'],
+  ex:'close 뒤에 <b>목적어</b>(roads)가 있거나 주어 다음 동사 자리면 ‘닫다’. be동사 뒤나 close to면 ‘가까운’. 문제집에서 맞힌 유형이에요.', w:'close=닫다; 가까운|close friend=친한 친구|station=역'},
+ {id:'m3-3',t:'s8',p:'w',q:'위 대화의 밑줄 친 <u>I can’t believe it!</u>에 담긴 의도로 알맞은 것은?',a:1,
+  o:['놀람 표현하기|이빨이 없다는 말에 놀랐다.','당부하기|부탁하는 말이 아니다.','의무 말하기|have to, must의 쓰임.','소망 말하기|I hope ~, I want ~.','기대 표현하기|I’m looking forward to ~.'],
+  ex:'의도 문제에서 I can’t believe it!은 무조건 <b>놀람</b>. 문제집에서 비워 둔 문제와 같아요.', w:'believe=믿다|surprise=놀람|wish=소망'},
+ {id:'m3-4',t:'s8',q:'(A)에 들어갈 말로 가장 알맞은 것은?',box:'A: Look at that duck. It’s standing on one leg.<br>B: (A) _______________<br>A: It does that to stay warm.<br>B: Really? I didn’t know that.',a:2,
+  o:['What does it eat?|먹이를 묻는 말.','Why does it do that?|이유를 물었고 “따뜻하게 있으려고”로 답했다.','When does it sleep?|시간을 묻는 말.','Where does it live?|장소를 묻는 말.','How many legs does it have?|다리 개수.'],
+  ex:'답이 <b>to + 동사원형(목적)</b>이면 질문은 Why. 주어가 it이니 does를 써요.', w:'duck=오리|stand on one leg=한 다리로 서다|stay warm=따뜻하게 있다'},
+ {id:'m3-5',t:'s12',p:'d',q:'위 대화에서 유나가 언젠가 해 보고 싶다고 한 일은?',a:3,
+  o:['민호와 함께 그림 그리기|없다.','런던에서 연기하기|연기는 민호의 꿈.','민호의 영화 의상 만들기|make clothes for your movies.','무대 꾸미기|없다.','민호의 사진 찍기|없다.'],
+  ex:'Maybe I can ~ someday = 언젠가 내가 ~할 수도 있어.', w:'clothes=옷|someday=언젠가|maybe=아마'},
+ {id:'m3-6',t:'s4',p:'d',q:'위 대화의 <u>My dream is to open my own shop.</u>의 to open과 쓰임이 같은 것은?',a:3,
+  o:['I came here to see you.|보려고. 목적.','She was sad to lose the game.|져서. 감정의 원인.','His job is to teach children.|is 뒤 보어, ‘가르치는 것’. 같은 쓰임.','We left early to catch the train.|타려고. 목적.','He studied hard to pass the test.|통과하려고. 목적.'],
+  ex:'My dream / His job / My plan + is + to ~ → ‘~하는 것이다’.', w:'dream=꿈|teach=가르치다|lose=지다|catch the train=기차를 타다'},
+ {id:'m3-7',t:'s11',p:'r1',q:'윗글의 과일박쥐 이야기의 제목으로 가장 알맞은 것은?',a:1,
+  o:['먹이를 찾아 떠나는 대식가 과일박쥐|이동 이유(과일)와 대식가.','박쥐의 잠버릇|없는 내용.','아프리카의 과일 종류|과일은 이유일 뿐.','국립공원 관광 안내|관계없다.','박쥐의 천적|없다.'],
+  ex:'제목은 <b>누가 + 왜</b>가 다 들어가야 해요. 너무 좁거나 없는 내용은 지워요. 문제집에서 좁은 제목을 고른 적이 있어요.', w:'title=제목|travel=이동하다|big eater=대식가'},
+ {id:'m3-8',t:'s9',q:'다음 중 어법상 옳지 <b>않은</b> 것은?',a:5,
+  o:['They come from all over Africa.|맞다.','A bat eats a lot of fruit.|한 마리 → eats. 맞다.','The park is in Zambia.|맞다.','Millions of bats visit the park.|여러 마리 → visit. 맞다.','Fruit bats flies to Zambia every year.|주어 fruit bats는 여러 마리 → fly.'],
+  ex:'주어 끝에 s가 있으면(bats) 동사에는 s가 없고, 주어가 하나면(a bat) 동사에 s가 붙어요.', w:'fruit bat=과일박쥐|millions of=수백만의|a lot of=많은'},
+ {id:'m3-9',t:'s11',p:'r2',q:'윗글의 내용과 일치하는 것을 <b>모두</b> 고르면?',box:'a. 홍게는 평소 숲에 산다.<br>b. 홍게는 알을 낳으러 바다로 간다.<br>c. 해파리는 해가 질 때 이동을 시작한다.<br>d. 해파리는 해에게서 에너지를 얻는다.<br>e. 사람들은 홍게에게 먹이를 준다.',a:3,
+  o:['a, c|c는 해가 뜰 때.','b, c, e|c, e는 틀림.','a, b, d|모두 본문에 있다.','a, b, c|c는 틀림.','c, d, e|c, e는 틀림.'],
+  ex:'rise(뜨다)와 set(지다)을 바꾼 선지가 자주 나와요.', w:'lay eggs=알을 낳다|get energy=에너지를 얻다|feed=먹이를 주다|sun sets=해가 지다'},
+ {id:'m3-10',t:'s9',q:'빈칸에 들어갈 말로 가장 알맞은 것은?',box:'During this period, the whole island _____ red.',a:2,
+  o:['look|주어 the whole island는 하나.','looks|하나 → looks.','looking|동사 자리에 -ing만 쓸 수 없다.','to look|동사 자리다.','are look|be동사와 일반동사를 함께 쓸 수 없다.'],
+  ex:'During this period는 꾸며 주는 말이에요. 진짜 주어는 the whole island.', w:'period=기간|whole=전체의|look red=붉게 보이다'},
+ {id:'m3-11',t:'s11',p:'r2',q:'윗글의 <u>is home to</u>의 뜻으로 알맞은 것은?',a:2,
+  o:['~의 집을 짓다|아니다.','~의 서식지이다|호수가 해파리가 사는 곳이다.','~에게 집으로 돌아가다|아니다.','~을 방문하다|아니다.','~을 떠나다|아니다.'],
+  ex:'A is home to B = A는 B가 사는 곳이다. 작년 기출 본문에도 나온 표현이에요.', w:'be home to=~의 서식지이다|millions of=수백만의|golden jellyfish=황금해파리'},
+ {id:'m3-12',t:'s11',p:'r2',q:'윗글의 내용과 일치하지 <b>않는</b> 것은?',a:5,
+  o:['해파리는 아침에 해 쪽으로 헤엄친다.|맞다.','해파리는 오후에 돌아온다.|맞다.','홍게가 이동할 때 섬이 붉게 보인다.|맞다.','사람들은 홍게를 위해 다리를 만든다.|맞다.','홍게는 12월에 바다로 간다.|10월이다. 12월은 박쥐 이야기.'],
+  ex:'달 이름이 나오면 어느 동물 이야기인지 짝지어요. 박쥐 10~12월, 홍게 10월.', w:'swim back=헤엄쳐 돌아오다|toward=~쪽으로|October=10월'},
+ {id:'m3-13',t:'s12',p:'f1',q:'글쓴이가 <u>When you watch a movie, what do you pay attention to?</u>로 글을 시작한 이유는?',a:4,
+  o:['영화 줄거리를 알려 주려고|아니다.','배우를 소개하려고|아니다.','영화관 예절을 알리려고|아니다.','독자가 영화 소리에 관심을 갖게 하려고|질문으로 시작해 소리 이야기로 이끈다.','음악을 추천하려고|아니다.'],
+  ex:'글을 질문으로 시작하면 대부분 <b>관심 끌기</b>예요.', w:'pay attention to=~에 주의를 기울이다|story=이야기, 줄거리|actor=배우'},
+ {id:'m3-14',t:'s3',p:'f1',q:'윗글의 <u>I fry bacon to make the sound of rain.</u>과 뜻이 같은 것은?',a:1,
+  o:['I fry bacon in order to make the sound of rain.|in order to = ~하기 위해.','I fry bacon because make the sound of rain.|because 뒤에는 주어+동사.','I fry bacon so as making the sound of rain.|so as to + 동사원형.','I’m going to fry bacon and make rain.|be going to는 ‘~할 예정’.','I fry bacon in order make the sound of rain.|in order 뒤 to가 빠졌다.'],
+  ex:'목적 = <b>to = in order to = so as to</b> + 동사원형. be going to는 함정! 문제집에서 두 번 놓친 곳이에요.', w:'fry=튀기다|bacon=베이컨|in order to=~하기 위해|so as to=~하기 위해'},
+ {id:'m3-15',t:'s12',p:'f2',q:'윗글의 <u>Thank you for having me.</u>의 뜻으로 가장 알맞은 것은?',a:2,
+  o:['저를 가져 주셔서 고마워요.|글자 그대로 해석한 함정.','불러 주셔서 고마워요.|인터뷰에 초대해 준 데 대한 인사.','선물을 주셔서 고마워요.|아니다.','기다려 주셔서 고마워요.|아니다.','도와주셔서 고마워요.|아니다.'],
+  ex:'have someone = (손님으로) 맞이하다. 인터뷰나 방송 끝 인사로 자주 나와요.', w:'have=(손님으로) 맞이하다|pleasure=기쁨|My pleasure=천만에요'},
+ {id:'m3-16',t:'s12',q:'주어진 단어를 배열하여 우리말을 영작할 때, 네 번째에 오는 단어는?',box:'펜으로 책상을 두드려 보세요.<br>( with / desk / a / tap / your / pen )',a:1,
+  o:['with|Tap your desk with a pen. 네 번째.','your|두 번째.','desk|세 번째.','a|다섯 번째.','pen|여섯 번째.'],
+  ex:'명령문은 <b>동사원형</b>으로 시작해요. Tap + 무엇을(your desk) + 무엇으로(with a pen).', w:'tap=톡톡 두드리다|desk=책상|with=~으로, ~을 가지고'},
+ {id:'m3-17',t:'s5',q:'빈칸에 because of가 들어갈 문장은?',a:4,
+  o:['I was late _____ I missed the bus.|뒤에 주어+동사 → because.','_____ it was cold, I wore a coat.|because.','She cried _____ the movie was sad.|because.','The flight was delayed _____ the storm.|the storm은 명사 → because of.','_____ he was hungry, he ate a sandwich.|because.'],
+  ex:'빈칸 뒤에 <b>동사</b>가 있는지 찾아요. was, missed가 있으면 because.', w:'flight=비행기 편|delay=지연시키다|storm=폭풍|wear=입다'},
+ {id:'m3-18',t:'s1',q:'두 문장의 뜻이 서로 <b>다른</b> 것은?',a:1,
+  o:['You must not swim here. = You don’t have to swim here.|금지 ≠ 필요 없음.','You don’t have to hurry. = You need not hurry.|둘 다 서두를 필요 없다.','You must clean your room. = You have to clean your room.|둘 다 해야 한다.','He must go now. = He has to go now.|둘 다 가야 한다.','We don’t need to wait. = We don’t have to wait.|둘 다 기다릴 필요 없다.'],
+  ex:'must = have to(긍정일 때만 같아요). 부정이 되면 must not(금지) ≠ don’t have to(필요 없음).', w:'hurry=서두르다|clean=청소하다|swim=수영하다|wait=기다리다'},
+ {id:'m3-19',t:'s2',q:'다음 중 어법상 어색한 것은?',a:4,
+  o:['Tom must not go home now.|맞다.','She has to take care of her sister.|맞다.','He doesn’t have to come.|맞다.','Minsu has to reads a book.|has to 뒤에는 동사원형 read.','Do they have to leave?|맞다.'],
+  ex:'have to / has to / had to / must 뒤에는 언제나 <b>동사원형</b>. 문제집에서 놓친 함정이에요.', w:'take care of=돌보다|leave=떠나다|read=읽다'},
+ {id:'m3-20',t:'s4',q:'밑줄 친 to부정사가 명사적 용법(~하는 것)인 것만 고른 것은?',box:'a. I decided <u>to join</u> the club.<br>b. She ran <u>to catch</u> the bus.<br>c. <u>To learn</u> French, she went to France.<br>d. <u>To read</u> books is my hobby.<br>e. We hope <u>to win</u>.',a:4,
+  o:['a, b|b는 목적.','b, c|둘 다 목적.','c, d|c는 목적.','a, d, e|가입하는 것, 읽는 것, 이기는 것.','a, c, e|c는 목적.'],
+  ex:'c와 d를 비교해요. To learn French, + she went(문장이 또 있음) → 목적. To read books + is(바로 동사) → 주어.', w:'decide=결정하다|join=가입하다|hobby=취미|hope=바라다'},
+ {id:'m3-21',t:'s4',q:'<보기>의 밑줄 친 부분과 쓰임이 같은 것은?',box:'I was a fool <u>to give up</u> my dream.',a:2,
+  o:['I’m glad <u>to meet</u> you.|만나서. 감정의 원인.','She must be kind <u>to help</u> the old man.|도와주다니 친절한 게 틀림없다. 판단의 근거.','He went out <u>to walk</u> his dog.|산책시키려고. 목적.','We were sad <u>to say</u> goodbye.|작별 인사를 해서. 감정의 원인.','I came to Seoul <u>to see</u> my uncle.|만나려고. 목적.'],
+  ex:'<보기>는 ‘꿈을 포기하다니 나는 바보였다’. 판단(바보, 친절함)의 이유를 말하는 to예요. 작년 기출 21번 정답과 같은 쓰임!', w:'fool=바보|give up=포기하다|kind=친절한|walk a dog=개를 산책시키다'},
+ {id:'m3-22',t:'s7',q:'<보기>의 밑줄 친 when과 쓰임이 같은 것은?',box:'Can you tell me <u>when</u> the movie starts?',a:4,
+  o:['<u>When</u> I was a child, I liked dogs.|~할 때.','Wash your hands <u>when</u> you come home.|~할 때.','<u>When</u> it rains, I stay home.|~할 때.','I don’t know <u>when</u> he will arrive.|언제 도착할지. 의문사.','She was happy <u>when</u> she won.|~할 때.'],
+  ex:'의문사 when(간접의문) 뒤에는 미래 will을 그대로 써요. I don’t know when he <b>will</b> arrive. ⭕', w:'arrive=도착하다|wash=씻다|child=아이'},
+ {id:'m3-23',t:'s7',q:'빈칸에 들어갈 말로 가장 알맞은 것은?',box:'When they heard the news, they _____ very excited.',a:5,
+  o:['are|heard(과거)와 시제가 맞지 않는다.','will be|과거 이야기다.','is|주어 they, 그리고 과거.','be|동사 자리에 원형을 쓸 수 없다.','were|과거끼리 맞춘다.'],
+  ex:'when절이 과거(heard)면 주절도 과거(were). 문제집에서 놓친 ‘are → were’와 같아요.', w:'hear=듣다(과거 heard)|news=소식|excited=신이 난'},
+ {id:'m3-24',t:'s2',essay:true,q:'다음 우리말을 <조건>에 맞게 영작하시오.',box:'민수는 첫 버스를 타기 위해 일찍 일어나야 한다.',
+  cond:['have to를 주어에 맞게 쓸 것.','to부정사로 목적을 나타낼 것.','11단어로 된 한 문장으로 쓸 것.'],
+  model:'Minsu has to get up early to catch the first bus.',
+  chk:[['주어 Minsu에 맞게 has to get up을 썼다',2,'has to get up'],['to catch the first bus로 목적을 썼다',1,'to catch the first bus'],['11단어 한 문장으로 썼다',1,'^\\S+(\\s+\\S+){10}$']],
+  ex:'Minsu는 한 사람 → <b>has to</b>. ‘타기 위해’ → <b>to catch</b>. 두 가지 약점을 한 문장에 모았어요.', w:'get up=일어나다|early=일찍|catch=(버스를) 타다|first bus=첫 버스'},
+]});
+const POINTS = [3,3,4,4,4,4,4,4,4,4,4,4,4,4,4,5,5,4,4,5,5,5,5,4];
+const SKILLS = {
+ s1:{n:'must · must not · don’t have to', les:'l1', fb:'금지(must not)와 필요 없음(don’t have to)을 먼저 가려요. 문장 뒤의 이유(위험해, 무료야)가 힌트예요.'},
+ s2:{n:'have to 모양 바꾸기', les:'l1', fb:'주어가 하나면 has to, 과거는 had to, 부정·의문은 do/does가 맡아요. 뒤에는 언제나 동사원형.'},
+ s3:{n:'‘~하려고’ 목적 표현', les:'l2', fb:'to = in order to = so as to + 동사원형. be going to는 ‘~할 예정’이라 목적이 아니에요.'},
+ s4:{n:'to부정사 용법 구별', les:'l2', fb:'to를 손으로 가리고 앞만 읽어요. 문장이 끝나면 ‘~하려고/~해서’, 덜 끝나면 ‘~하는 것’.'},
+ s5:{n:'because vs because of', les:'l3', fb:'뒤에 주어+동사가 있으면 because, 명사만 있으면 because of.'},
+ s6:{n:'because · so · even though', les:'l3', fb:'because 왜냐하면(이유 앞), so 그래서(결과 앞), even though 비록 ~지만.'},
+ s7:{n:'when의 뜻과 시제', les:'l6', fb:'미래 이야기면 when절은 현재형, 과거 이야기면 when절도 과거형이에요.'},
+ s8:{n:'놀람 · 이유 묻기 표현', les:'l4', fb:'I can’t believe it! = Unbelievable! (놀람). Why ~? = What is the reason ~? Why don’t ~?는 다른 뜻!'},
+ s9:{n:'주어에 맞는 동사 모양', les:'l5', fb:'주어가 하나면 동사에 -s(is, rises, does). and로 이어진 동사도 같은 주어를 따라요.'},
+ s10:{n:'어휘와 영영 풀이', les:'l7', fb:'단어를 소리 내어 읽고, 뜻을 한국어로 먼저 떠올린 다음 선지와 비교해요.'},
+ s11:{n:'Lesson 7 본문', les:'l7', fb:'동물마다 어디서, 언제, 왜 이동하는지 표로 정리해요.'},
+ s12:{n:'Lesson 8 본문과 대화', les:'l8', fb:'소리와 물건 짝(비-베이컨, 스케이트-가위, 말-코코넛)과 조언 문장을 기억해요.'},
+};
+
+PASS.duck = `<p><b>A:</b> Look at that duck. It’s standing on one leg.</p><p><b>B:</b> Why does it do that?</p><p><b>A:</b> It does that to stay warm.</p><p><b>B:</b> Really? I didn’t know that.</p>`;
+PASS_KO.duck = `<p>A: 저 오리 좀 봐. 한 다리로 서 있어.<br>B: 왜 그러는 거야?<br>A: 따뜻하게 있으려고 그러는 거야.<br>B: 정말? 몰랐어.</p>`;
+
+// lv 1 = 쉬운 문제(먼저 나와요), lv 2 = 한 단계 위
+const PRACTICE = [
+ {id:'p1',t:'s1',lv:1,q:'have to의 뜻으로 알맞은 것은?',a:1,o:['~해야 한다|must와 같은 뜻.','~할 필요가 없다|don’t have to.','~하면 안 된다|must not.','~할 수 있다|can.','~하고 싶다|want to.'],ex:'have to = must = ~해야 한다.',w:'have to=~해야 한다|must=~해야 한다'},
+ {id:'p2',t:'s1',lv:1,q:'don’t have to의 뜻으로 알맞은 것은?',a:3,o:['~해야 한다|have to.','~하면 안 된다|must not.','~할 필요가 없다|안 해도 돼.','~할 것이다|will.','~했다|과거.'],ex:'don’t를 붙이면 ‘해야 한다’의 반대 ‘<b>안 해도 된다</b>’가 돼요. ‘하면 안 된다’가 아니에요!',w:'don’t have to=~할 필요가 없다'},
+ {id:'p3',t:'s1',lv:1,q:'must not의 뜻으로 알맞은 것은?',a:2,o:['~해야 한다|must.','~하면 안 된다|금지.','~할 필요가 없다|don’t have to.','~해도 된다|may.','~하는 중이다|진행형.'],ex:'must not = 하면 안 돼(금지). 🚫 표시를 떠올려요.',w:'must not=~하면 안 된다'},
+ {id:'p4',t:'s1',lv:2,q:'다음 문장과 바꿔 쓸 수 있는 것은?',box:'You don’t have to take this medicine.',a:3,o:['You must not take this medicine.|먹으면 안 된다. 금지.','You ought not to take this medicine.|먹지 말아야 한다. 금지 쪽.','You need not take this medicine.|먹을 필요가 없다. 같은 뜻.','You may not take this medicine.|먹으면 안 된다.','You should take this medicine.|먹어야 한다.'],ex:'don’t have to = <b>need not</b> = don’t need to. 문제집에서 ought not to를 골랐던 문제와 같아요.',w:'take medicine=약을 먹다|need not=~할 필요가 없다|ought not to=~하지 말아야 한다'},
+ {id:'p5',t:'s1',lv:2,q:'빈칸에 들어갈 말로 가장 알맞은 것은?',box:'The museum is free. You _____ pay.',a:3,o:['must|무료인데 꼭 내야 한다는 어색하다.','have to|위와 같다.','don’t have to|무료라서 낼 필요가 없다.','has to|주어 You에 맞지 않는다.','must not|돈을 내는 걸 금지할 이유가 없다.'],ex:'free(무료) → 필요 없음 → don’t have to.',w:'museum=박물관|free=무료의|pay=돈을 내다'},
+ {id:'p6',t:'s1',lv:2,q:'빈칸에 들어갈 말로 가장 알맞은 것은?',box:'You _____ touch the paintings. It’s a rule.',a:2,o:['don’t have to|‘만질 필요는 없다’. 규칙과 맞지 않는다.','must not|‘만지면 안 된다’. 규칙!','have to|‘만져야 한다’. 어색하다.','need not|don’t have to와 같은 뜻.','doesn’t have to|주어 You와 맞지 않는다.'],ex:'It’s a rule(규칙이야) → 금지 → must not.',w:'touch=만지다|painting=그림|rule=규칙'},
+ {id:'p7',t:'s2',lv:1,q:'빈칸에 들어갈 말로 알맞은 것은?',box:'She _____ clean her room.',a:2,o:['have to|She는 한 사람.','has to|She → has to.','haves to|이런 말은 없다.','having to|동사 자리다.','is have to|be동사와 함께 쓰지 않는다.'],ex:'I / You / We / They → have to, He / She / It / Minsu → <b>has to</b>.',w:'clean=청소하다|room=방'},
+ {id:'p8',t:'s2',lv:1,q:'빈칸에 들어갈 말로 알맞은 것은?',box:'I _____ do my homework yesterday.',a:3,o:['have to|yesterday는 과거.','has to|주어 I에 맞지 않고 과거도 아니다.','had to|과거는 주어와 관계없이 had to.','have had|이 문장에 맞지 않다.','having to|동사 자리다.'],ex:'yesterday, last night가 보이면 <b>had to</b>.',w:'homework=숙제|yesterday=어제'},
+ {id:'p9',t:'s2',lv:2,q:'빈칸에 들어갈 말로 알맞은 것은?',box:'He _____ wear a uniform. (그는 교복을 입을 필요가 없다.)',a:2,o:['don’t have to|He에는 doesn’t.','doesn’t have to|doesn’t + have to.','doesn’t has to|doesn’t 뒤에는 have.','not have to|doesn’t가 필요하다.','hasn’t to|이렇게 쓰지 않는다.'],ex:'doesn’t가 이미 -s 역할을 하니 뒤는 <b>have</b>로 돌아가요.',w:'wear=입다|uniform=교복, 제복'},
+ {id:'p10',t:'s2',lv:2,q:'어법상 옳은 의문문은?',a:3,o:['Does she has to go?|Does 뒤에는 have.','Do she have to go?|she에는 Does.','Does she have to go?|맞다.','Has she to go?|이렇게 쓰지 않는다.','Does she have go?|to가 빠졌다.'],ex:'의문문: Do/Does + 주어 + <b>have to</b> + 동사원형?',w:'go=가다'},
+ {id:'p11',t:'s2',lv:2,q:'빈칸에 들어갈 말로 알맞지 <b>않은</b> 것은?',box:'Minsu has to _____.',a:4,o:['study|동사원형. 가능.','read a book|가능.','go to bed early|가능.','reads a book|has to 뒤에는 동사원형만.','help his mom|가능.'],ex:'has to 뒤에 또 -s를 붙이면 안 돼요. 문제집에서 놓친 함정이에요.',w:'study=공부하다|go to bed=자러 가다|help=돕다'},
+ {id:'p12',t:'s2',lv:2,q:'다음 중 어법상 어색한 것은?',a:1,o:['Tom must don’t go home now.|must의 부정은 must not.','You don’t have to hurry.|맞다.','She has to practice.|맞다.','Do we have to wait?|맞다.','They had to leave early.|맞다.'],ex:'must 뒤에 바로 not. must don’t, must doesn’t는 없어요.',w:'hurry=서두르다|practice=연습하다|leave=떠나다'},
+ {id:'p13',t:'s3',lv:1,q:'빈칸에 들어갈 말로 알맞은 것은?',box:'Minsu went to the bakery _____ some bread.',a:2,o:['buy|동사가 두 개 붙을 수 없다.','to buy|빵을 사려고.','buying|목적은 to부정사로.','bought|동사가 두 개.','for buy|for 뒤에는 동사원형을 쓰지 않는다.'],ex:'‘~하려고’ = to + 동사원형.',w:'bakery=빵집|bread=빵'},
+ {id:'p14',t:'s3',lv:1,q:'두 문장을 한 문장으로 바르게 바꾼 것은?',box:'I went to the library. I wanted to borrow a book.',a:1,o:['I went to the library to borrow a book.|빌리려고. 맞다.','I went to the library borrowing a book.|목적이 아니다.','I went to the library for borrow a book.|for 뒤 동사원형 불가.','I went to the library borrowed a book.|동사가 두 개.','I went to the library and to borrow a book.|어색하다.'],ex:'wanted to(~하고 싶었다) → 목적 to부정사로 합쳐요. 문제집에서 맞힌 유형!',w:'library=도서관|borrow=빌리다'},
+ {id:'p15',t:'s3',lv:2,q:'다음 문장과 뜻이 <b>다른</b> 것은?',box:'They sing to find a partner.',a:3,o:['They sing in order to find a partner.|같은 뜻.','They sing so as to find a partner.|같은 뜻.','They’re going to find a partner.|‘짝을 찾을 예정이다’. 목적이 아니다.','They sing because they want to find a partner.|같은 뜻.','They do that in order to find a partner.|같은 뜻.'],ex:'be going to = ~할 예정. 모양이 비슷해서 함정으로 나와요. 문제집에서 놓친 문제예요.',w:'sing=노래하다|partner=짝|in order to=~하기 위해'},
+ {id:'p16',t:'s3',lv:2,q:'다음 중 어법상 옳은 것은?',a:2,o:['We stopped at a shop in order buy ice cream.|in order to buy.','He looked in the mirror so as to fix his hair.|맞다.','I go jogging every day keep fit.|to keep fit.','I called my friend invited her.|to invite.','I practice the piano in order getting better.|in order to get.'],ex:'in order와 so as 뒤에는 꼭 <b>to + 동사원형</b>. 문제집 오류 수정에서 to를 빠뜨렸던 곳이에요.',w:'mirror=거울|fix=고치다, 정리하다|keep fit=건강을 유지하다|get better=나아지다'},
+ {id:'p17',t:'s3',lv:2,q:'다음 우리말을 영어로 바르게 옮긴 것은?',box:'그것은 따뜻하게 있기 위해 그렇게 해.',a:2,o:['It do that to stay warm.|It에는 does.','It does that to stay warm.|맞다.','It does that stay warm.|to가 빠졌다.','It does that staying warm.|목적은 to부정사.','It doing that to stay warm.|동사가 없다.'],ex:'두 가지를 함께 봐요. 주어 It → <b>does</b>, 목적 → <b>to stay</b>. 문제집에서 비워 둔 문제예요.',w:'stay warm=따뜻하게 있다|do that=그렇게 하다'},
+ {id:'p18',t:'s4',lv:1,q:'밑줄 친 to부정사가 ‘~하는 것’의 뜻인 것은?',a:1,o:['I want <u>to learn</u> more.|want의 목적어.','She ran <u>to catch</u> the bus.|타려고.','I saved money <u>to buy</u> shoes.|사려고.','He came <u>to help</u> me.|도와주려고.','We met <u>to study</u>.|공부하려고.'],ex:'I want. 여기서 끊으면 “뭘?” 하고 묻게 되죠. 그래서 to learn이 ‘배우는 것’이에요.',w:'learn=배우다|save money=돈을 모으다|help=돕다'},
+ {id:'p19',t:'s4',lv:1,q:'밑줄 친 to부정사가 ‘~하기 위해’의 뜻인 것은?',a:4,o:['I like <u>to sing</u>.|노래하는 것.','She hopes <u>to win</u>.|이기는 것.','<u>To climb</u> mountains is hard.|오르는 것(주어).','<u>To learn</u> French, she went to France.|배우려고. 문장 앞의 목적.','My dream is <u>to fly</u>.|나는 것(보어).'],ex:'To ~로 시작해도 콤마 뒤에 주어+동사(she went)가 또 있으면 ‘~하려고’.',w:'climb=오르다|mountain=산|French=프랑스어'},
+ {id:'p20',t:'s4',lv:2,q:'밑줄 친 to부정사의 쓰임이 나머지와 <b>다른</b> 것은?',a:3,o:['The dog did tricks <u>to get</u> rewards.|받으려고.','He got up early <u>to exercise</u>.|운동하려고.','Do you want <u>to learn</u> more?|want의 목적어. 명사적.','She went out <u>to buy</u> milk.|사려고.','We hurried <u>to catch</u> the train.|타려고.'],ex:'문제집에서 Do you want to learn more?를 ‘목적’으로 표시한 적이 있어요. want 뒤는 늘 ‘~하는 것’!',w:'trick=재주|reward=보상|exercise=운동하다|hurry=서두르다'},
+ {id:'p21',t:'s4',lv:2,q:'밑줄 친 부분이 감정의 원인을 나타내는 것은?',a:1,o:['I’m sorry <u>to hear</u> that.|들어서 유감이다.','She must be smart <u>to say</u> so.|그렇게 말하다니. 판단의 근거.','He went home <u>to rest</u>.|쉬려고. 목적.','I want <u>to be</u> a cook.|되는 것.','They practiced <u>to win</u>.|이기려고.'],ex:'sorry, glad, sad, surprised 뒤의 to → ‘~해서’.',w:'sorry=유감스러운|rest=쉬다|cook=요리사'},
+ {id:'p22',t:'s4',lv:2,q:'밑줄 친 부분이 판단의 근거를 나타내는 것은?',a:1,o:['He must be brave <u>to say</u> that.|그런 말을 하다니 용감한 게 틀림없다.','I was happy <u>to meet</u> her.|만나서. 감정.','He went to school <u>to learn</u>.|배우려고. 목적.','She likes <u>to dance</u>.|춤추는 것.','We were sad <u>to lose</u>.|져서. 감정.'],ex:'must be + 형용사 + to, was a fool + to → ‘~하다니’. 작년 기출 21번에 나온 쓰임이에요.',w:'brave=용감한|dance=춤추다|lose=지다'},
+ {id:'p23',t:'s5',lv:1,q:'빈칸에 들어갈 말로 알맞은 것은?',box:'I stayed home _____ the heavy rain.',a:2,o:['because|뒤에 동사가 없다.','because of|the heavy rain은 명사.','so|그래서. 뜻이 맞지 않는다.','when|~할 때. 뒤에 문장이 와야 한다.','but|그러나. 어색하다.'],ex:'빈칸 뒤 the heavy rain에는 동사가 없어요 → because of.',w:'stay home=집에 있다|heavy rain=폭우'},
+ {id:'p24',t:'s5',lv:1,q:'빈칸에 들어갈 말로 알맞은 것은?',box:'I stayed home _____ it rained heavily.',a:2,o:['because of|뒤에 주어+동사가 있다.','because|it(주어) rained(동사).','so|이유 앞에는 because.','of|이것만으로는 안 된다.','but|어색하다.'],ex:'바로 앞 문제와 비교해요. 뒤에 rained(동사)가 생겼으니 because.',w:'heavily=심하게, 많이|rain=비가 오다'},
+ {id:'p25',t:'s5',lv:2,q:'다음 중 어법상 옳지 <b>않은</b> 것은?',a:4,o:['Because of the noise, I couldn’t sleep.|맞다.','I was late because of the traffic jam.|맞다.','He was absent because he was sick.|맞다.','She smiled because of she was happy.|she was(주어+동사) → because.','We canceled the trip because of the storm.|맞다.'],ex:'because of 뒤에 she, it, he 같은 주어가 보이면 바로 의심해요.',w:'noise=소음|traffic jam=교통 체증|absent=결석한|cancel=취소하다|storm=폭풍'},
+ {id:'p26',t:'s5',lv:2,q:'두 문장의 뜻이 같도록 빈칸에 알맞은 것은?',box:'Because of the heavy rain, we put off our picnic.<br>= Because _______________, we put off our picnic.',a:3,o:['the heavy rain|because 뒤에는 주어+동사가 필요.','of it rained|of를 지워야 한다.','it rained heavily|주어+동사로 바꿨다.','heavy rain it|어순이 틀렸다.','raining heavily|주어가 없다.'],ex:'the heavy rain(명사) → it rained heavily(주어+동사). 문제집 서술형에서 “주어 동사”라고 고쳐 받은 문제예요.',w:'put off=미루다|picnic=소풍'},
+ {id:'p27',t:'s6',lv:1,q:'빈칸에 들어갈 말로 알맞은 것은?',box:'I was hungry, _____ I ate a sandwich.',a:2,o:['because|‘왜냐하면 샌드위치를 먹었다’. 순서가 반대.','so|배고팠다, 그래서 먹었다.','even though|‘배고팠지만 먹었다’. 어색하다.','because of|뒤에 문장이 있다.','when|어색하다.'],ex:'원인, <b>so</b> 결과. 결과 because 원인. 문제집에서 이 자리에 even though를 썼어요.',w:'hungry=배고픈|sandwich=샌드위치'},
+ {id:'p28',t:'s6',lv:2,q:'빈칸에 들어갈 말로 알맞은 것은?',box:'_____ it was cold, he didn’t wear a coat.',a:3,o:['Because|‘추웠기 때문에 안 입었다’. 어색하다.','So|문장 앞에 쓰지 않는다.','Even though|‘추웠지만 안 입었다’. 자연스럽다.','Because of|뒤에 문장이 있다.','When|덜 자연스럽다.'],ex:'예상과 반대되는 일이 이어지면 <b>even though</b>(비록 ~지만).',w:'cold=추운|wear=입다|coat=외투|even though=비록 ~이지만'},
+ {id:'p29',t:'s6',lv:2,q:'흐름상 어색한 문장은?',a:5,o:['I wore a raincoat because it rained a lot.|비가 와서 비옷. 자연스럽다.','She drank water because she was thirsty.|목이 말라서 물. 자연스럽다.','He went to the dentist because he had a toothache.|이가 아파서 치과. 자연스럽다.','I was tired because I stayed up late.|늦게 자서 피곤. 자연스럽다.','She washed her face because the river was not clean.|강이 더러워서 세수? 어색하다.'],ex:'because 앞뒤를 “~해서 ~했다”로 이어 읽어 봐요. 문제집에서 ①을 골랐던 문제와 같은 유형이에요.',w:'raincoat=비옷|thirsty=목마른|dentist=치과 의사|toothache=치통|river=강'},
+ {id:'p30',t:'s7',lv:1,q:'밑줄 친 when이 ‘~할 때’의 뜻인 것은?',a:3,o:['<u>When</u> is your birthday?|언제.','<u>When</u> does the class start?|언제.','I was happy <u>when</u> I saw her.|볼 때.','Do you know <u>when</u> he left?|언제.','<u>When</u> will you come?|언제.'],ex:'when 바로 뒤에 동사나 조동사(is, does, will)가 오면 대부분 ‘언제’. 이건 잘하는 부분이에요!',w:'birthday=생일|class=수업|leave=떠나다(과거 left)'},
+ {id:'p31',t:'s7',lv:1,q:'빈칸에 들어갈 말로 알맞은 것은?',box:'I’ll call you when I _____ home.',a:2,o:['will get|when절에 will을 쓰지 않는다.','get|미래 일이어도 when절은 현재형.','got|과거가 아니다.','getting|동사 자리다.','to get|동사 자리다.'],ex:'‘시간(접속사) + 현재가 미래 대신’. 문제집에 별표 친 규칙이에요.',w:'call=전화하다|get home=집에 도착하다'},
+ {id:'p32',t:'s7',lv:2,q:'빈칸에 들어갈 말로 알맞은 것은?',box:'My hands got cold when I _____ outside yesterday.',a:2,o:['go|어제 일이다.','went|과거 이야기는 when절도 과거.','will go|어제 일이다.','goes|주어 I, 그리고 과거.','going|동사 자리다.'],ex:'현재형 규칙은 <b>미래</b>일 때만. 문제집에서 went를 go로 고쳐서 틀린 적이 있어요.',w:'hand=손|cold=차가운|outside=밖에'},
+ {id:'p33',t:'s7',lv:2,q:'다음 중 어법상 어색한 것은?',a:1,o:['When I will go to Busan, I’ll visit my aunt.|when절에는 go.','I count to 10 when I get angry.|맞다.','When she was young, she lived in Jeju.|맞다.','Call me when you arrive.|맞다.','When it snows, we play outside.|맞다.'],ex:'when절 안에서 will을 보면 지우고 현재형으로! (단, ‘언제’로 해석되면 will 가능)',w:'count=세다|angry=화난|arrive=도착하다'},
+ {id:'p34',t:'s8',lv:1,q:'놀람을 나타내는 표현이 <b>아닌</b> 것은?',a:5,o:['I can’t believe it!|놀람.','Unbelievable!|놀람.','Really? That’s amazing!|놀람.','What a surprise!|놀람.','I’m sorry to hear that.|유감.'],ex:'놀람: I can’t believe it! / Unbelievable! / What a surprise! / That’s amazing!',w:'amazing=놀라운|surprise=놀라운 일'},
+ {id:'p35',t:'s8',lv:1,q:'빈칸에 들어갈 철자가 바른 것은?',box:'I can’t believe it! = _______!',a:1,o:['Unbelievable|un + believe + able, e를 빼고 able.','Believable|‘믿을 수 있는’. 반대.','Unbelieveble|철자가 틀렸다. 문제집에서 고쳐 쓴 철자예요.','Believe|동사 ‘믿다’.','Unbelief|‘불신’이라는 명사.'],ex:'un(아닌) + believ(믿다) + able(~할 수 있는) = <b>unbelievable</b>.',w:'unbelievable=믿을 수 없는|believe=믿다'},
+ {id:'p36',t:'s8',lv:2,q:'다음 문장과 바꿔 쓸 수 <b>없는</b> 것은?',box:'Why do birds sing?',a:4,o:['What is the reason birds sing?|같은 뜻.','For what reason do birds sing?|같은 뜻.','Tell me why birds sing.|같은 뜻.','Why don’t birds sing?|‘새는 왜 노래하지 않아?’',' Do you know why birds sing?|같은 뜻.'],ex:'이유 묻기 다섯 가지를 한 묶음으로 외워요. Why don’t는 빼고!',w:'bird=새|reason=이유'},
+ {id:'p37',t:'s8',lv:2,q:'대화의 흐름상 어색한 것은?',box:'A: What did you learn from the book? (ⓐ)<br>B: Gray whales swim more than 16,000 km every year. (ⓑ)<br>A: Why do they travel so far? (ⓒ)<br>B: To find food and have babies. They don’t have any teeth, too.<br>A: I won’t believe it! (ⓓ) How do they eat?<br>A: I want to read that book, too. (ⓔ)',a:4,o:['ⓐ|자연스럽다.','ⓑ|자연스럽다.','ⓒ|자연스럽다.','ⓓ|놀랄 때는 I can’t believe it!','ⓔ|자연스럽다. 문제집에서 고른 답.'],ex:'won’t는 ‘~하지 않을 것이다’. 놀람 표현은 <b>can’t</b> believe예요.',w:'learn=배우다|travel=이동하다|teeth=이빨(tooth의 복수)'},
+ {id:'p38',t:'s9',lv:1,q:'빈칸에 들어갈 말로 알맞은 것은?',box:'Jellyfish Lake in Palau _____ home to golden jellyfish.',a:3,o:['be|동사 모양을 바꿔야 한다.','are|주어는 Lake 하나.','is|Jellyfish Lake(하나) → is.','am|I에만 쓴다.','being|동사 자리다.'],ex:'in Palau는 꾸며 주는 말. 진짜 주어는 Jellyfish Lake 하나 → <b>is</b>. 문제집에서 비워 둔 문제예요.',w:'lake=호수|be home to=~의 서식지이다'},
+ {id:'p39',t:'s9',lv:1,q:'빈칸에 들어갈 말로 알맞은 것은?',box:'When the sun _____, the jellyfish start to swim.',a:2,o:['rise|해는 하나.','rises|the sun → rises.','rising|동사 자리다.','to rise|동사 자리다.','risen|동사 자리다.'],ex:'when절 안에도 주어가 있어요. the sun 하나 → rises.',w:'sun=해|rise=(해가) 뜨다'},
+ {id:'p40',t:'s9',lv:2,q:'빈칸에 들어갈 말로 알맞은 것은?',box:'Every day, they move across the lake and then _____ back.',a:2,o:['swims|주어는 they.','swim|they → swim. move와 같은 모양.','swimming|move와 모양이 맞지 않는다.','to swim|move와 모양이 맞지 않는다.','is swim|틀린 모양.'],ex:'and로 이어진 동사는 <b>같은 주어</b>를 따라요. they move ... and swim. 문제집에서 swims를 골랐어요.',w:'move across=가로질러 이동하다|swim back=헤엄쳐 돌아오다'},
+ {id:'p41',t:'s9',lv:2,q:'빈칸에 들어갈 말로 알맞은 것은?',box:'Why _____ it do that?',a:2,o:['do|it에는 does.','does|it → does.','is|뒤에 일반동사 do가 있다.','are|it에 맞지 않는다.','doing|조동사 자리다.'],ex:'Why do they ~? / Why <b>does</b> it ~? 주어를 보고 고르기.',w:'do that=그렇게 하다'},
+ {id:'p42',t:'s10',lv:1,q:'protect의 뜻으로 알맞은 것은?',a:1,o:['보호하다|맞다.','행진하다|march.','따라가다|follow.','숨다|hide.','(알을) 낳다|lay.'],ex:'To keep the crabs safe = to protect the crabs.',w:'protect=보호하다|march=행진하다|follow=따라가다|hide=숨다|lay=낳다'},
+ {id:'p43',t:'s10',lv:2,q:'짝지어진 단어의 관계가 나머지와 <b>다른</b> 것은?',a:1,o:['begin – finish|시작하다 ↔ 끝내다. 반대.','actual – real|같은 뜻.','various – different|같은 뜻.','ocean – sea|같은 뜻.','whole – entire|같은 뜻.'],ex:'학원 모의고사에서 맞힌 문제예요. 같은 뜻 짝 4개를 외워 두면 바로 풀려요.',w:'begin=시작하다|finish=끝내다|ocean=대양, 바다|entire=전체의'},
+ {id:'p44',t:'s10',lv:2,q:'두 문장의 빈칸에 공통으로 들어갈 말은?',box:'• You should _____ attention to every sound.<br>• We need to _____ for the tickets.',a:3,o:['give|어색하다.','take|어색하다.','pay|pay attention to(주의를 기울이다), pay for(값을 내다).','get|어색하다.','make|어색하다.'],ex:'pay는 ‘돈을 내다’ 말고도 pay attention to로 자주 나와요.',w:'pay attention to=~에 주의를 기울이다|pay for=~의 값을 내다|ticket=표'},
+ {id:'p45',t:'s11',lv:1,p:'r1',q:'다음 질문에 대한 답으로 알맞은 것은?',box:'Why do fruit bats travel to Kasanka National Park?',a:2,o:['To lay eggs|홍게 이야기.','To eat wild fruit|맞다.','To find water|없다.','To escape the cold|없다.','To meet people|없다.'],ex:'Why 질문 → 본문의 to + 동사원형(to eat wild fruit)을 찾아요.',w:'travel=이동하다|escape=피하다'},
+ {id:'p46',t:'s11',lv:1,p:'r2',q:'홍게가 이동할 때 섬이 붉게 보이는 이유는?',a:2,o:['꽃이 피어서|없다.','수백만 마리 홍게가 곳곳에 있어서|crabs are everywhere.','해가 져서|없다.','사람들이 길을 칠해서|없다.','단풍이 들어서|없다.'],ex:'and 앞뒤가 원인과 결과예요. crabs are everywhere, and the whole island looks red.',w:'everywhere=곳곳에|whole=전체의'},
+ {id:'p47',t:'s12',lv:1,p:'f1',q:'미아가 스케이트 타는 소리를 내는 방법은?',a:1,o:['가위를 책상 위에서 움직인다.|move scissors across a desk.','베이컨을 튀긴다.|빗소리.','코코넛 껍데기를 부딪친다.|말이 걷는 소리.','얼음을 긁는다.|없다.','숟가락으로 책상을 두드린다.|2부의 조언.'],ex:'비 = 베이컨, 스케이트 = 가위, 말 = 코코넛.',w:'scissors=가위|move=움직이다|across=가로질러'},
+ {id:'p48',t:'s12',lv:2,p:'f2',q:'미아가 펜과 숟가락으로 책상을 두드려 보라고 한 까닭은?',a:1,o:['두 소리가 다르다는 것을 느끼게 하려고|The two sounds are different.','책상을 고치려고|없다.','특별한 도구를 사게 하려고|사지 않아도 된다고 했다.','시끄럽게 하려고|없다.','두 소리가 같다는 것을 보여 주려고|반대.'],ex:'예시 바로 뒤 문장이 이유예요.',w:'tap=톡톡 두드리다|spoon=숟가락|different=다른'},
+];
+
+/* ── 드릴 ── */
+const DRILLS = {
+ d1:{n:'have to 삼총사', d:'빈칸에 알맞은 말을 골라요', c:[['must','must / have to','꼭 해야 해'],['mustnot','must not','하면 안 돼'],['dont','don’t have to','안 해도 돼']],
+  it:[['You _____ wear a seat belt in a car.','must','안전띠는 꼭 매야 해요'],['You _____ run in the hallway.','mustnot','복도에서 뛰면 안 돼요'],['Tomorrow is Sunday. You _____ get up early.','dont','일요일이라 일찍 일어날 필요가 없어요'],['It’s free. You _____ pay.','dont','무료라서 낼 필요가 없어요'],['You _____ touch the paintings in the museum.','mustnot','그림을 만지면 안 돼요'],['You _____ stop at a red light.','must','빨간불에는 꼭 멈춰야 해요'],['You _____ use your phone during the test.','mustnot','시험 중에 휴대폰을 쓰면 안 돼요'],['I already finished it. I _____ do it again.','dont','이미 끝내서 다시 할 필요가 없어요'],['You _____ be quiet in the library.','must','도서관에서는 조용히 해야 해요'],['You _____ swim here. It’s dangerous.','mustnot','위험해서 수영하면 안 돼요'],['We have lots of food. You _____ bring any.','dont','음식이 많아서 가져올 필요가 없어요'],['Students _____ wear uniforms at our school.','must','교복을 꼭 입어야 해요'],['You _____ feed the animals at the zoo.','mustnot','동물원에서 먹이를 주면 안 돼요'],['You _____ hurry. We have lots of time.','dont','시간이 많아서 서두를 필요가 없어요'],['You _____ brush your teeth before bed.','must','자기 전에 꼭 이를 닦아야 해요'],['You _____ tell anyone. It’s a secret.','mustnot','비밀이라 말하면 안 돼요']]},
+ d2:{n:'to부정사 세 얼굴', d:'색칠된 to부정사의 뜻을 골라요', c:[['N','~하는 것','명사적'],['A','~하려고','목적'],['E','~해서','감정의 원인']],
+  it:[['I want [to learn] more.','N','want의 목적어'],['She went out [to buy] milk.','A','우유를 사려고'],['I was happy [to see] you.','E','만나서 기뻤어'],['[To learn] French, she went to France.','A','콤마 뒤에 문장이 또 있으면 목적'],['[To climb] this mountain is hard.','N','바로 is가 오면 주어'],['My dream is [to fly].','N','is 뒤 보어'],['They sing [to find] a partner.','A','짝을 찾으려고'],['I’m sorry [to hear] that.','E','들어서 유감이야'],['He decided [to go].','N','decide의 목적어'],['The dog did tricks [to get] rewards.','A','상을 받으려고'],['We were sad [to lose] the game.','E','져서 슬펐어'],['I hope [to travel] around the world.','N','hope의 목적어'],['It does that [to stay] warm.','A','따뜻하게 있으려고'],['She was surprised [to hear] the news.','E','들어서 놀랐어'],['I like [to play] with my dog.','N','like의 목적어'],['He turned on the light [to read].','A','읽으려고']]},
+ d3:{n:'because 가르기', d:'빈칸에 알맞은 말을 골라요', c:[['bc','because','뒤에 주어+동사'],['bco','because of','뒤에 명사']],
+  it:[['I stayed home _____ the rain.','bco','the rain은 명사'],['I stayed home _____ it rained.','bc','it rained는 주어+동사'],['She was late _____ the traffic jam.','bco','the traffic jam은 명사'],['He was happy _____ he won.','bc','he won은 주어+동사'],['The game was canceled _____ the storm.','bco','the storm은 명사'],['_____ I was sick, I stayed in bed.','bc','I was는 주어+동사'],['_____ the noise, I couldn’t sleep.','bco','the noise는 명사'],['I wore a coat _____ it was cold.','bc','it was는 주어+동사'],['We were tired _____ the long trip.','bco','the long trip은 명사'],['She cried _____ the movie was sad.','bc','the movie was는 주어+동사'],['The road was closed _____ an accident.','bco','an accident는 명사'],['He missed the bus _____ he got up late.','bc','he got up은 주어+동사'],['_____ the heavy rain, we put off the picnic.','bco','the heavy rain은 명사'],['I couldn’t sleep _____ I drank coffee.','bc','I drank는 주어+동사']]},
+ d4:{n:'Lesson 7 단어', d:'단어의 뜻을 골라요. 🔊로 발음도 들어요', mc:true, en:true,
+  it:[['travel','이동하다, 여행하다'],['reason','이유'],['fruit bat','과일박쥐'],['national park','국립공원'],['all over','곳곳에, 전역에'],['big eater','대식가'],['weight','무게'],['wild','야생의'],['rainy season','우기'],['march','행진하다'],['toward','~쪽으로'],['lay eggs','알을 낳다'],['period','기간'],['whole','전체의'],['protect','보호하다'],['bridge','다리'],['safely','안전하게'],['be home to','~의 서식지이다'],['across','가로질러'],['follow','따라가다'],['energy','에너지'],['rise','(해가) 뜨다'],['journey','여행, 여정'],['give birth to','~을 낳다'],['unbelievable','믿을 수 없는'],['stay warm','따뜻하게 있다']]},
+ d5:{n:'Lesson 8 단어', d:'단어의 뜻을 골라요. 🔊로 발음도 들어요', mc:true, en:true,
+  it:[['pay attention to','~에 주의를 기울이다'],['actor','배우'],['interview','인터뷰'],['Foley artist','영화 효과음 제작자'],['create','만들어 내다'],['various','다양한'],['actual','실제의'],['clear','또렷한, 분명한'],['enough','충분히'],['scene','장면'],['add','더하다'],['everyday','일상의'],['object','물건'],['creative','창의적인'],['fry','튀기다'],['scissors','가위'],['coconut shell','코코넛 껍데기'],['tool','도구'],['different','다른'],['the same','같은'],['fashion designer','패션 디자이너'],['on stage','무대 위에서'],['someday','언젠가'],['dream','꿈'],['have to','~해야 한다'],['because of','~ 때문에']]},
+};
+
+/* ── 개념 학습 ── g: w=약점, s=잘하는 것, t=본문 ── */
+const LESSONS = [
+ {id:'l1',n:'have to 삼총사',g:'w',sk:['s1','s2'],dr:'d1',hot:'문제집 have to 19문제 중 6개 놓침',
+  h:`<h3>1단계: 그림으로 기억하기</h3>
+  <table><tr><th>✅ must = have to</th><td>꼭 해야 해<br><span lang="en">You must wear a seat belt.</span></td></tr><tr><th>🚫 must not</th><td>하면 안 돼 (금지)<br><span lang="en">You must not swim here.</span></td></tr><tr><th>😌 don’t have to</th><td>안 해도 돼 (필요 없음) = <b>need not</b><br><span lang="en">You don’t have to hurry.</span></td></tr></table>
+  <p class="rule">must not과 don’t have to는 둘 다 not이 있지만 뜻이 완전히 달라요.<br>🚫 하면 큰일 나 ↔ 😌 해도 되고 안 해도 돼</p>
+  <p>힌트는 문장 뒤에 있어요. <b>It’s dangerous.</b>(위험해) → 🚫 / <b>It’s free.</b>(무료야) → 😌</p>
+  <h3>2단계: 모양 바꾸기</h3>
+  <table><tr><th>기본</th><td>I / You / We / They <b>have to</b></td></tr><tr><th>주어가 하나</th><td>He / She / It / Minsu <b>has to</b></td></tr><tr><th>부정</th><td>don’t have to / <b>doesn’t have to</b></td></tr><tr><th>의문</th><td>Do you have to ~? / <b>Does she have to ~?</b></td></tr><tr><th>과거</th><td>누구든 <b>had to</b></td></tr><tr><th>뒤에는</th><td>언제나 동사원형. has to read ⭕ has to reads ✕</td></tr></table>
+  <h3>3단계: 내가 걸렸던 함정</h3><ul><li>don’t have to = <b>need not</b>. ought not to, may not, must not은 ✕</li><li>Kate <b>has</b> to clean (have to ✕)</li><li>Minsu has to <b>read</b> (reads ✕)</li><li>Tom must <b>not</b> go (must don’t ✕)</li></ul>`},
+ {id:'l2',n:'to부정사: ~하려고 vs ~하는 것',g:'w',sk:['s3','s4'],dr:'d2',hot:'문제집에서 용법 구별 3개, 목적 표현 2개 놓침',
+  h:`<h3>1단계: to를 가리고 앞만 읽기</h3>
+  <p>앞부분만으로 문장이 끝나면 ‘~하려고’, 덜 끝나서 “뭘?” 하고 묻게 되면 ‘~하는 것’이에요.</p>
+  <table><tr><th>She went out | to buy milk.</th><td>“She went out.” 끝! → <b>~하려고</b></td></tr><tr><th>I want | to learn more.</th><td>“I want.” 뭘? → <b>~하는 것</b></td></tr><tr><th>I was happy | to see you.</th><td>감정 + to → <b>~해서</b></td></tr><tr><th>He was a fool | to give up.</th><td>판단 + to → <b>~하다니</b></td></tr></table>
+  <p class="rule">want, like, hope, decide, start, begin + to → 언제나 ‘~하는 것’</p>
+  <h3>2단계: 문장 맨 앞의 To</h3>
+  <p lang="en"><b>To learn French,</b> she went to France.</p><p>콤마 뒤에 주어+동사가 또 있으니 → ‘프랑스어를 <b>배우려고</b>’</p>
+  <p lang="en"><b>To learn French</b> is fun.</p><p>바로 is가 오니 → ‘프랑스어를 <b>배우는 것은</b>’</p>
+  <h3>3단계: ‘~하려고’ 바꿔 쓰기</h3>
+  <p class="rule">to = <b>in order to</b> = <b>so as to</b> = because ~ want to</p>
+  <ul><li>in order, so as 뒤에 <b>to</b>를 꼭 써요. in order buy ✕</li><li><b>be going to</b>는 ‘~할 예정’. 목적이 아니에요!</li></ul>`},
+ {id:'l3',n:'because vs because of',g:'w',sk:['s5','s6'],dr:'d3',hot:'서술형 전환에서 한 번 놓침',
+  h:`<h3>1단계: 뒤를 보면 끝</h3>
+  <table><tr><th>because</th><td>+ 주어 + 동사<br><span lang="en">because <b>it rained</b> heavily</span></td></tr><tr><th>because of</th><td>+ 명사<br><span lang="en">because of <b>the heavy rain</b></span></td></tr></table>
+  <p class="rule">빈칸 뒤에 동사(was, rained, got)가 있으면 because, 없으면 because of</p>
+  <h3>2단계: 바꿔 쓰기</h3>
+  <table><tr><td lang="en">because of the heavy rain</td><td lang="en">because it rained heavily</td></tr><tr><td lang="en">because of his cold</td><td lang="en">because he had a cold</td></tr><tr><td lang="en">because of the traffic jam</td><td lang="en">because the traffic was bad</td></tr></table>
+  <p>Because 문장이 앞에 오면 콤마를 찍어요. <span lang="en">Because I was sick, I stayed home.</span></p>
+  <h3>3단계: 헷갈리는 친구들</h3>
+  <table><tr><th>because</th><td>왜냐하면. <b>이유</b> 앞에</td></tr><tr><th>so</th><td>그래서. <b>결과</b> 앞에<br><span lang="en">I was hungry, so I ate.</span></td></tr><tr><th>even though</th><td>비록 ~지만. 예상과 반대<br><span lang="en">Even though it was cold, he didn’t wear a coat.</span></td></tr></table>`},
+ {id:'l4',n:'놀람 · 이유 묻기 표현',g:'w',sk:['s8'],hot:'문제집 놀람 표현 5문제 중 3개 놓침',
+  h:`<h3>1단계: 놀람 표현 묶음</h3>
+  <table><tr><th>놀람</th><td lang="en">I can’t believe it!<br>Unbelievable!<br>What a surprise!<br>Really? That’s amazing!</td></tr></table>
+  <p class="rule">철자: un + believ + <b>able</b> → unbelievable (unbelieveble ✕)</p>
+  <ul><li>I <b>won’t</b> believe it ✕ → I <b>can’t</b> believe it ⭕</li><li>“의도로 알맞은 것은?” → <b>놀람 표현하기</b></li></ul>
+  <h3>2단계: 이유 묻기 묶음</h3>
+  <table><tr><th>같은 뜻</th><td lang="en">Why do they travel so far?<br>What is the reason they travel so far?<br>For what reason do they travel so far?<br>Tell me why they travel so far.<br>Do you know why they travel so far?</td></tr><tr><th>다른 뜻</th><td><span lang="en">Why don’t they ~?</span> 왜 ~하지 않아?<br><span lang="en">Why don’t you ~?</span> ~하는 게 어때? (제안)</td></tr></table>
+  <h3>3단계: 이유 답하기</h3><p lang="en">Why does it do that? → It does that <b>to stay</b> warm.<br>Why do they sing? → They sing <b>to find</b> a partner.</p>`},
+ {id:'l5',n:'주어 보고 동사 모양 정하기',g:'w',sk:['s9'],hot:'직접 쓰는 문제에서 is, does, rises를 빠뜨림',
+  h:`<h3>1단계: 주어가 하나면 -s</h3>
+  <table><tr><th>하나</th><td lang="en">The sun <b>rises</b>. / It <b>does</b> that. / The lake <b>is</b> home to ~.</td></tr><tr><th>여럿</th><td lang="en">Red crabs <b>march</b>. / They <b>do</b> that. / Bats <b>are</b> big eaters.</td></tr></table>
+  <h3>2단계: 진짜 주어 찾기</h3>
+  <p lang="en">Jellyfish Lake <i>in Palau</i> <b>is</b> home to ~.</p><p>in Palau는 꾸며 주는 말이에요. 괄호로 묶고 남은 주어(Lake) 하나 → is.</p>
+  <p lang="en"><i>During this period,</i> the whole island <b>looks</b> red.</p>
+  <h3>3단계: and로 이어지면 같은 모양</h3>
+  <p lang="en">They <b>move</b> across the lake and then <b>swim</b> back.</p><p>swim의 주어도 they예요. swims ✕</p>
+  <p class="rule">do / does / did / have to / must / can 뒤에는 언제나 동사원형</p>`},
+ {id:'l6',n:'when의 두 얼굴과 시제',g:'s',sk:['s7'],hot:'의문사 · 접속사 구별은 거의 다 맞혔어요!',
+  h:`<h3>이미 잘하는 것</h3><p>‘언제’(의문사)와 ‘~할 때’(접속사) 구별은 문제집에서 거의 다 맞혔어요. 보기마다 ‘의’, ‘접’을 적는 방법이 아주 좋아요.</p>
+  <h3>시제만 정리해요</h3>
+  <table><tr><th>미래 이야기</th><td>when절은 <b>현재형</b><br><span lang="en">I’ll call you when I <b>get</b> home.</span></td></tr><tr><th>과거 이야기</th><td>when절도 주절도 <b>과거형</b><br><span lang="en">When they <b>heard</b> the news, they <b>were</b> excited.</span></td></tr><tr><th>‘언제’일 때</th><td>will 그대로 OK<br><span lang="en">I don’t know when he <b>will</b> arrive.</span></td></tr></table>
+  <p class="rule">현재형 규칙은 미래일 때만! 과거 문장(went)까지 현재형으로 바꾸지 않아요.</p>`},
+ {id:'l7',n:'Lesson 7 본문과 단어',g:'t',sk:['s10','s11'],dr:'d4',hot:'Why Do Animals Travel?',
+  h:`<h3>세 동물 한눈에</h3>
+  <table><tr><th></th><th>어디로</th><th>언제</th><th>왜</th></tr><tr><th>과일박쥐</th><td>잠비아 카산카 국립공원</td><td>10~12월</td><td>야생 과일을 먹으려고</td></tr><tr><th>홍게</th><td>크리스마스섬 숲 → 바다</td><td>10월 우기</td><td>알을 낳으려고</td></tr><tr><th>황금해파리</th><td>팔라우 해파리 호수</td><td>매일</td><td>해에게서 에너지를 얻으려고</td></tr></table>
+  <h3>시험에 잘 나오는 문장</h3><ul lang="en"><li>They come from <b>all over</b> Africa. (곳곳에서)</li><li>They go <b>there</b> to eat wild fruit. (there = 공원)</li><li>They eat more than their <b>weight</b>. (몸무게보다 더)</li><li>People close some roads and build bridges <b>to protect</b> them.</li><li>Jellyfish Lake <b>is home to</b> golden jellyfish.</li><li>They follow the sun to get energy from <b>it</b>. (it = the sun)</li><li>They <b>begin to swim</b> toward the sun. (수영하는 것을 시작)</li></ul>
+  <h3>대화</h3><p>회색고래: 먹이와 새끼 낳기 때문에 긴 여행을 해요. 이빨이 없다는 말에 <span lang="en">I can’t believe it!</span></p>`},
+ {id:'l8',n:'Lesson 8 본문과 단어',g:'t',sk:['s12'],dr:'d5',hot:'Behind Movie Sounds',
+  h:`<h3>폴리 아티스트</h3><p>영화에 들어갈 소리를 만드는 사람. 실제 소리는 화면에서 충분히 또렷하지 않아서(<span lang="en">not clear enough</span>) 소리를 새로 만들어 더해요.</p>
+  <table><tr><th>소리</th><th>만드는 방법</th></tr><tr><td>비</td><td>베이컨 튀기기 (fry bacon)</td></tr><tr><td>스케이트</td><td>가위를 책상 위에서 움직이기 (scissors)</td></tr><tr><td>말이 걷는 소리</td><td>코코넛 껍데기 부딪치기 (coconut shells)</td></tr></table>
+  <h3>조언과 표현</h3><ul lang="en"><li>You can start by just playing with sounds.</li><li>You <b>don’t have to</b> use special tools. (= need not)</li><li>You should <b>pay more attention to</b> every sound around you.</li><li>new ways <b>of</b> creating sounds = new ways <b>to</b> make sounds</li><li>Thank you for having me. (불러 주셔서 고마워요)</li></ul>
+  <h3>꿈 대화</h3><ul lang="en"><li>My dream is <b>to become</b> a fashion designer. (되는 것)</li><li>What do you want <b>to be</b>?</li><li>I enjoy <b>being</b> in front of the camera.</li><li>Maybe we can <b>work</b> together someday.</li></ul>`},
+];
+
+/* ── 문제집에서 놓친 문제 ── */
+const PAST = [
+ {t:'s1',q:'You don’t have to take this medicine.과 같은 뜻',me:'You ought not to ~',ans:'You need not ~',why:'금지(ought not to)와 필요 없음(need not)을 섞었어요.'},
+ {t:'s2',q:'So she _____ clean the room.',me:'have to',ans:'has to',why:'주어 she는 한 사람이라 has to.'},
+ {t:'s2',q:'Minsu has to _____. (알맞지 않은 것)',me:'다른 보기',ans:'reads a book',why:'has to 뒤에는 동사원형만 와요.'},
+ {t:'s8',q:'I can’t believe it! = _____!',me:'믿을 수 없다 (한국어)',ans:'Unbelievable',why:'영어로 바꿔 쓰는 연습이 필요해요. 철자는 unbelievable.'},
+ {t:'s8',q:'대화에서 흐름상 어색한 것',me:'I want to read that book, too.',ans:'I won’t believe it!',why:'놀랄 때는 can’t believe예요.'},
+ {t:'s3',q:'Why do they sing? 뒤에 알맞지 않은 것',me:'They sing to find a partner.',ans:'They’re going to find a partner.',why:'be going to는 ‘~할 예정’이라 목적이 아니에요.'},
+ {t:'s4',q:'To learn French, she goes to France.의 용법',me:'명사적 (주어)',ans:'부사적 (목적)',why:'콤마 뒤에 문장이 또 있으면 ‘~하려고’.'},
+ {t:'s5',q:'Because of the heavy rain = Because _____',me:'of the heavy rain',ans:'it rained heavily',why:'because 뒤에는 주어+동사가 와요.'},
+ {t:'s9',q:'they move across the lake and then [swims / swim] back',me:'swims',ans:'swim',why:'swim의 주어도 they예요.'},
+ {t:'s7',q:'My hands got cold when I went outside. (어법)',me:'went → go로 고침',ans:'고칠 곳 없음',why:'과거 이야기는 when절도 과거예요.'},
+];
+
+const $=s=>document.querySelector(s),app=$('#app'),KEY='eng_final_v1';
+let S={q:{},ex:{},hist:[],les:{},dr:{},day:{}};
+try{S=Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const ALL={};MOCKS.forEach(m=>m.qs.forEach(q=>ALL[q.id]=q));PRACTICE.forEach(q=>ALL[q.id]=q);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt=s=>s.replace(/<보기>/g,'&lt;보기&gt;').replace(/<조건>/g,'&lt;조건&gt;');
+const CIR='<svg viewBox="0 0 40 40" aria-hidden="true"><path class="pen" d="M25 5C12 1 3 11 4 22c1 11 12 16 22 13 10-3 13-15 8-23C31 6 24 4 18 6"/></svg>';
+const SLA='<svg class="t" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" stroke-dasharray="3 5"/></svg>';
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const mmss=s=>(s<0?'-':'')+String(Math.abs(s)/60|0).padStart(2,'0')+':'+String(Math.abs(s)%60).padStart(2,'0');
+const go=h=>{if(location.hash==='#'+h)route();else location.hash=h};
+const back=(h,t)=>`<button class="back" data-go="${h}">← ${t}</button>`;
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()};
+const rec=(id,pick,ok)=>{const D0=S.day||(S.day={});D0[today()]=(D0[today()]||0)+1;const r=S.q[id]||(S.q[id]={n:0,ok:0});r.n++;if(ok)r.ok++;r.last=ok?1:0;r.pick=pick;save()};
+const wrongIds=()=>Object.keys(S.q).filter(id=>S.q[id].last===0&&ALL[id]);
+let tick=null,P=null,D=null;
+
+/* 발음 듣기 */
+let VO=null;
+function say(t){const sp=window.speechSynthesis;if(!sp)return;sp.cancel();const u=new SpeechSynthesisUtterance(t.replace(/~/g,'something'));u.lang='en-US';u.rate=.85;
+  if(!VO)VO=sp.getVoices().find(v=>/^en[-_]US/i.test(v.lang))||sp.getVoices().find(v=>/^en/i.test(v.lang));if(VO)u.voice=VO;sp.speak(u)}
+if(window.speechSynthesis)speechSynthesis.onvoiceschanged=()=>{VO=null};
+const sayBtn=t=>`<button class="say" data-say="${esc(t)}" aria-label="${esc(t)} 발음 듣기">🔊</button>`;
+const words=w=>w?`<div class="words"><b>단어 풀이</b><div>${w.split('|').map(x=>{const[a,b]=x.split('=');return`<span class="wd">${sayBtn(a)}<b lang="en">${a}</b><span>${b}</span></span>`}).join('')}</div></div>`:'';
+
+function skillStat(){const st={};for(const id in S.q){const q=ALL[id];if(!q||q.essay)continue;const o=st[q.t]||(st[q.t]={n:0,ok:0});o.n++;o.ok+=S.q[id].last}return st}
+function skillBars(st){return Object.keys(SKILLS).filter(k=>st[k]).map(k=>{const s=st[k],r=s.ok/s.n;return`<div class="sk"><div class="row"><span>${SKILLS[k].n}</span><b>${s.ok}/${s.n}</b></div><div class="bar"><i class="${r<.6?'bad':''}" style="width:${r*100}%"></i></div></div>`}).join('')}
+
+/* 문제 카드. o.pick: 고른 답, o.done: 채점 상태로 보이기, o.pt: 배점 */
+function qCard(q,no,o={}){
+  const done=o.done,ok=done&&o.pick===q.a;
+  let h=`<div class="q"><div class="qh"><span class="mark">${no}${done&&!q.essay?(ok?CIR:SLA):''}</span><div>${fmt(q.q)}${o.pt?` <small>[${o.pt}점]</small>`:''}</div></div>`;
+  if(q.box)h+=`<div class="box">${q.box}</div>`;
+  if(q.essay)return h+`<div class="box c"><ol style="margin:0;padding-left:20px">${q.cond.map(c=>`<li>${c}</li>`).join('')}</ol></div></div>`;
+  h+=q.o.map((x,i)=>{const[t,n]=x.split('|'),k=i+1;
+    const c=done?(k===q.a?'ok':k===o.pick?'no':''):(k===o.pick?'sel':'');
+    const inner=`<span class="n">${k}</span><span>${t}${done?`<em>${k===q.a?'정답. ':k===o.pick?'내가 고른 답. ':''}${n}</em>`:''}</span>`;
+    return done?`<div class="o ${c}">${inner}</div>`:`<button class="o ${c}" data-pick="${q.id}:${k}" aria-pressed="${k===o.pick}">${inner}</button>`}).join('');
+  return h+'</div>';
+}
+const koBox=p=>PASS_KO[p]?`<details><summary>지문 해석 보기</summary><div class="pass ko">${PASS_KO[p]}</div></details>`:'';
+const passBox=(p,open,ko)=>p?(open?`<div class="pass" lang="en">${PASS[p]}</div>`:`<details><summary>지문 다시 보기</summary><div class="pass" lang="en">${PASS[p]}</div></details>`)+(ko?koBox(p):''):'';
+function exBox(q,pick){const ok=pick===q.a;return`<div class="ex"><p class="v ${ok?'':'t'}">${ok?CHEER[(q.id.length+pick)%CHEER.length]:pick?'괜찮아요, 지금 알면 시험에서 맞혀요':'답을 고르지 않았어요'}</p><p>${fmt(q.ex)}</p>${ok?'':`<p class="rule" style="margin:0 0 10px">${SKILLS[q.t].fb}</p>`}${words(q.w)}</div>`}
+
+/* 홈 */
+const KEYS=[['l1','have to 삼총사',['s1','s2'],'작년 2문제 + 서술형'],['l2','~하려고 vs ~하는 것',['s3','s4'],'작년 2문제'],['l3','because vs because of',['s5','s6'],'작년 1문제 + 서술형'],['l4','놀람 · 이유 표현',['s8'],'대화 문제'],['l5','주어 보고 동사 모양',['s9'],'영작 · 서술형']];
+const keyOn=k=>S.les[k[0]]&&Object.keys(S.q).filter(id=>ALL[id]&&k[2].includes(ALL[id].t)&&S.q[id].last===1).length>=2;
+function vHome(){
+  const st=skillStat(),w=wrongIds().length,tot=Object.keys(S.q).length;
+  const done=MOCKS.map(m=>S.hist.filter(h=>h.set===m.id).pop());
+  const on=KEYS.map(keyOn),nk=on.filter(Boolean).length,nextK=KEYS.find((k,i)=>!on[i]);
+  const mine=S.hist.map(h=>score(h).tot),best=mine.length?Math.max(...mine):null;
+  const dd=Math.round((new Date(2026,11,7)-new Date(new Date().toDateString()))/864e5),td=(S.day||{})[today()]||0;
+  const nm=MOCKS.find((m,i)=>!done[i]),cur=MOCKS.find(m=>S.ex[m.id]);
+  const todo=cur?['exam/'+cur.id,'풀던 모의고사 이어 하기',cur.title]:nextK?['l/'+nextK[0],`열쇠 ${KEYS.indexOf(nextK)+1} 열기: ${nextK[1]}`,S.les[nextK[0]]?'개념은 읽었어요. 문제 2개만 맞히면 열려요':'쉬운 개념부터 읽고 문제 2개 맞히기, 5분이면 돼요']:w>=5?['note','다시 잡기',`한 번 더 풀면 내 것이 되는 문제 ${w}개`]:nm?['mock',nm.title+' 도전','45분, 실전처럼 풀어 봐요']:['note','마무리 점검',w?`남은 문제 ${w}개`:'준비 끝! 자신 있게 시험 보러 가요'];
+  app.innerHTML=`<h1>영어 기말 레벨업</h1><div class="chiprow">${dd>0?`<span class="tag d">시험까지 D-${dd}</span>`:dd===0?'<span class="tag d">오늘 시험! 할 수 있어요</span>':''}<span class="tag">범위 Lesson 7·8</span>${td?`<span class="tag">오늘 ${td}문제 풀었어요</span>`:''}</div>
+  <div class="paper hero"><span class="s">이번 기말 목표</span>
+  <div class="goal"><b>100<small style="font-size:1.3rem">점</small></b><span>${best==null?'학원 모의고사 96점':'앱 모의고사 최고 '+best+'점'}</span>${best!=null&&best>96?`<span class="up">+${Math.round((best-96)*10)/10} 올랐어요</span>`:''}</div>
+  <p style="margin:0">학원 모의고사 96점, 이미 아주 잘하고 있어요. 남은 점수는 <b>문법 열쇠 다섯 개</b>에 숨어 있어요. 열쇠마다 쉬운 문제부터 풀어요.</p>
+  <div class="keys">${KEYS.map((k,i)=>`<button class="key ${on[i]?'on':k===nextK?'next':''}" data-go="l/${k[0]}"><span class="kc">${on[i]?'✓':i+1}</span><span class="g"><b>${k[1]}</b><small class="s">${on[i]?'열었어요!':k[3]}</small></span></button>`).join('')}</div>
+  <div class="row" style="flex-wrap:nowrap"><div class="bar g"><i style="width:${nk*20}%"></i></div><b>열쇠 ${nk}/5</b></div></div>
+  <h2>지금 할 일</h2><button class="li" data-go="${todo[0]}"><span class="g"><b>${todo[1]}</b><span class="s">${todo[2]}</span></span><span class="r">시작</span></button>
+  <h2>공부 방법</h2><div class="list">
+  <button class="li" data-go="learn"><span class="g"><b>배우기</b><span class="s">약점 개념 먼저, 단어 드릴과 발음 듣기</span></span><span class="r">${Object.keys(S.les).length}/${LESSONS.length}</span></button>
+  <button class="li" data-go="prac"><span class="g"><b>한 문제씩</b><span class="s">쉬운 문제부터. 고르면 해설과 단어 뜻이 나와요</span></span><span class="r">${PRACTICE.filter(q=>S.q[q.id]).length}/${PRACTICE.length}</span></button>
+  <button class="li" data-go="mock"><span class="g"><b>모의고사 3회</b><span class="s">작년 기출 순서 그대로, 23문항 + 서술형</span></span><span class="r">${done.filter(Boolean).length}/3</span></button>
+  <button class="li" data-go="past"><span class="g"><b>작년 시험 분석</b><span class="s">시험 구조와 문제집에서 놓친 10문제</span></span></button></div>
+  ${tot?`<h2>영역별 실력</h2><div class="paper">${skillBars(st)}</div>`:''}`;
+}
+
+/* 기출 분석 */
+function vPast(){
+  const by=[['어휘','1~2번',2],['대화문 (Lesson 7·8)','3~6번',4],['Lesson 7 본문','7~12번',6],['Lesson 8 본문','13~16번',4],['문법 (because, have to, to부정사, when)','17~23번',7],['서술형 영작','because + had to, 11단어',1]];
+  app.innerHTML=back('home','홈')+`<h1>작년 시험 분석</h1><p>작년 2학기 기말 영어는 Lesson 7·8에서 나왔고, 어휘 → 대화 → 본문 → 문법 → 서술형 순서였어요. 모의고사 3회도 같은 순서예요.</p>
+  <h2>이미 잘하는 것</h2><div class="paper good"><ul style="margin:0"><li><b>학원 모의고사 96점.</b> 본문 내용과 단어는 거의 완벽해요.</li><li><b>when의 ‘언제’ / ‘~할 때’ 구별.</b> 문제집에서 거의 다 맞혔어요.</li><li><b>본문 독해.</b> 내용 일치, 지칭 문제는 자신 있게 풀어요.</li><li><b>선지마다 ⭕ ✕ △ 표시.</b> 실수를 줄이는 아주 좋은 습관이에요.</li></ul></div>
+  <h2>어디서 얼마나 나왔나</h2><div class="paper"><table style="margin:0"><tr><th>영역</th><th>번호</th><th>문항</th></tr>${by.map(b=>`<tr><td>${b[0]}</td><td>${b[1]}</td><td>${b[2]}</td></tr>`).join('')}</table><p class="s" style="margin:10px 0 0">객관식 23문항 96점 + 서술형 4점. 문법 21~23번은 5점짜리라 점수가 커요.</p></div>
+  <h2>선생님이 좋아하는 문제 모양</h2><div class="paper"><ol class="steps" style="margin:0">
+  <li><b>ⓐ~ⓔ 중 어색한 것 / 해석이 틀린 것</b><br>밑줄마다 한국어로 해석해 보고 ⭕ ✕ 표시.</li>
+  <li><b>옳은 것을 모두 고른 것</b><br>하나씩 ⭕ ✕ 하고 마지막에 개수를 세요.</li>
+  <li><b>대답할 수 없는 질문</b><br>본문에 답이 없는 질문을 찾아요. 질문마다 본문에서 줄을 찾아 밑줄.</li>
+  <li><b>문법 5점짜리</b><br>to부정사 쓰임 구별, when 시제, have to 모양이 섞여 나와요.</li></ol></div>
+  <h2>문제집에서 놓친 10문제</h2><p class="s">대부분 have to, to부정사, because에 모여 있어요. 하나씩 고치면 돼요.</p><div class="list">${PAST.map((p,i)=>`<div class="paper" style="margin:0"><div class="row"><span class="mark">${i+1}${SLA}</span><b class="g" style="margin-left:8px">${SKILLS[p.t].n}</b></div><p style="margin:12px 0 4px" lang="en">${p.q}</p><p style="margin:0 0 4px">그때 고른 답 <b>${p.me}</b> → 정답 <b style="color:var(--green)">${p.ans}</b></p><p>${p.why}</p><div class="row"><button class="btn" data-go="l/${SKILLS[p.t].les}">개념 배우기</button><button class="btn" data-start="${p.t}">비슷한 문제 풀기</button></div></div>`).join('')}</div>
+  <h2>서술형은 이렇게</h2><div class="paper"><ol class="steps"><li>우리말에서 <b>시간 표시</b>(어젯밤, 매일)를 찾아 시제를 정해요.</li><li>조건에 나온 단어(because, have to)에 동그라미.</li><li>다 쓰면 <b>단어 수를 손가락으로</b> 세요. 하나만 달라도 감점이에요.</li><li>주어가 하나면 동사에 -s, 첫 글자는 대문자, 끝에 마침표.</li></ol></div>`;
+}
+
+/* 배우기 */
+function vLearn(){
+  const L=g=>LESSONS.filter(l=>l.g===g).map(l=>`<button class="li" data-go="l/${l.id}"><span class="g"><b>${l.n}</b><span class="s">${l.hot}</span></span><span class="r">${S.les[l.id]?'읽음':''}</span></button>`).join('');
+  app.innerHTML=`<h1>배우기</h1><p>자주 놓치는 것부터, 쉬운 그림으로 시작해요.</p><h2>약점 먼저</h2><div class="list">${L('w')}</div>
+  <h2>빠른 드릴</h2><p class="s">한 판 12개. 1~2분이면 끝나요. 단어 드릴은 🔊로 발음도 들어요.</p><div class="list">${Object.keys(DRILLS).map(k=>`<button class="li" data-go="d/${k}"><span class="g"><b>${DRILLS[k].n}</b><span class="s">${DRILLS[k].d}</span></span><span class="r">${S.dr[k]!=null?'최고 '+S.dr[k]+'/12':''}</span></button>`).join('')}</div>
+  <h2>잘하는 것 다지기</h2><div class="list">${L('s')}</div>
+  <h2>본문과 단어</h2><div class="list">${L('t')}<button class="li" data-go="past"><span class="g"><b>작년 시험 분석</b><span class="s">시험 구조와 놓친 문제</span></span></button></div>`;
+}
+function vLesson(id){
+  const l=LESSONS.find(x=>x.id===id);if(!l)return go('learn');
+  S.les[id]=1;save();const n=LESSONS[LESSONS.indexOf(l)+1];
+  app.innerHTML=back('learn','배우기')+`<h1>${l.n}</h1><p class="s">${l.hot}</p><div class="paper les">${fmt(l.h)}</div><div class="row">${l.dr?`<button class="btn p g" data-go="d/${l.dr}">드릴로 익히기</button>`:''}<button class="btn ${l.dr?'':'p'} g" data-start="${l.sk.join(',')}">쉬운 문제부터 풀기</button></div>${n?`<p style="margin-top:14px"><button class="btn w" data-go="l/${n.id}">다음: ${n.n}</button></p>`:''}`;
+}
+
+/* 드릴 */
+const hl=s=>s.replace('[','<mark>').replace(']','</mark>');
+function vDrill(id){const d=DRILLS[id];if(!d)return go('learn');D={id,i:0,ok:0,miss:[],it:shuf(d.it).slice(0,12)};drawD()}
+function drawD(pick){
+  const d=DRILLS[D.id];
+  if(D.i>=D.it.length){S.dr[D.id]=Math.max(S.dr[D.id]||0,D.ok);save();
+    app.innerHTML=back('learn','배우기')+`<h1>${d.n}</h1><div class="paper"><div class="score">${D.ok}<small>/12</small></div>${D.miss.length?`<p style="margin-top:10px"><b>다시 볼 것</b></p><ul>${D.miss.map(m=>`<li><b lang="en">${hl(m[0])}</b>: ${d.mc?m[1]:d.c.find(c=>c[0]===m[1])[1]+' ('+m[2]+')'}</li>`).join('')}</ul>`:'<p>모두 맞혔어요! 이제 내 거예요.</p>'}</div><button class="btn p w" data-d="re">한 판 더</button>`;return}
+  const x=D.it[D.i],done=pick!=null;
+  if(d.mc&&!D.opts)D.opts=shuf([x[1],...shuf([...new Set(d.it.filter(y=>y[1]!==x[1]).map(y=>y[1]))]).slice(0,3)]);
+  const os=d.mc?D.opts.map(o=>[o,o,'']):d.c;
+  app.innerHTML=`<div class="top">${back('learn','그만하기')}<b>${D.i+1} / 12</b></div><p class="s" style="text-align:center">${d.d}</p><div class="paper drill ${d.en?'':'sm'}" lang="en">${hl(x[0])}${d.en?`<div>${sayBtn(x[0])}</div>`:''}</div><div class="dopt">${os.map((o,i)=>`<button class="btn w ${done?(o[0]===x[1]?'ok':i===pick?'no':''):''}" ${done?'disabled style="opacity:1"':''} data-d="${i}">${o[1]}${o[2]?`<small>${o[2]}</small>`:''}</button>`).join('')}</div>${done?`<div class="ex" role="status"><p class="v ${os[pick][0]===x[1]?'':'t'}">${os[pick][0]===x[1]?'맞았어요!':'이렇게 기억해요'}</p><p>${d.mc?`<b lang="en">${x[0]}</b> = ${x[1]}`:x[2]}</p><button class="btn p w" data-d="next">다음</button></div>`:''}`;
+  if(d.en&&!done)say(x[0]);
+}
+
+/* 한 문제씩: 틀린 문제 → 안 푼 문제(쉬운 것부터) → 맞힌 문제 */
+const WEAK=['s1','s2','s3','s4','s5','s8','s9'];
+function order(qs){const g=[[],[],[]];qs.forEach(q=>{const r=S.q[q.id];g[!r?1:r.last?2:0].push(q)});g[1].sort((a,b)=>(a.lv||2)-(b.lv||2));return g.flat()}
+function start(list,from){if(!list.length)return;P={q:list.map(q=>q.id),i:0,ok:0,done:0,pick:null,from:from||'prac'};go('q')}
+function vPrac(){
+  const cnt=k=>{const a=PRACTICE.filter(q=>q.t===k);return[a.filter(q=>(S.q[q.id]||{}).last===1).length,a.length]};
+  const L=ks=>ks.map(k=>{const c=cnt(k);return c[1]?`<button class="li" data-start="${k}"><span class="g"><b>${SKILLS[k].n}</b>${WEAK.includes(k)?'<span class="s">자주 놓친 유형 · 쉬운 문제부터</span>':''}</span><span class="r">${c[0]}/${c[1]}</span></button>`:''}).join('');
+  app.innerHTML=`<h1>한 문제씩</h1><p>쉬운 문제가 먼저 나오고, 그다음 한 단계 위 문제가 나와요. 답을 고르면 해설과 <b>단어 뜻</b>이 함께 나와요. 헷갈린 문제는 끝에서 한 번 더!</p><button class="btn p w" data-start="weak">자주 놓친 유형 15문제 풀기</button>
+  <h2>약점 유형</h2><div class="list">${L(WEAK)}</div><h2>잘하는 유형과 본문</h2><div class="list">${L(Object.keys(SKILLS).filter(k=>!WEAK.includes(k)))}</div>`;
+}
+function vQ(){
+  if(!P)return go('prac');
+  if(P.i>=P.q.length){app.innerHTML=`<h1>다 풀었어요! 수고했어요</h1><div class="paper"><div class="score">${P.ok}<small>/${P.done}</small></div><p style="margin:10px 0 0">한 번에 맞힌 문제 수예요. ${P.ok<P.done?'두 번째에 맞힌 문제까지 합치면 전부 해냈어요.':'모두 한 번에 맞혔어요! 대단해요.'}</p></div><div class="row"><button class="btn p g" data-go="${P.from}">돌아가기</button><button class="btn g" data-go="home">열쇠 확인하기</button></div>`;return}
+  const q=ALL[P.q[P.i]],d=P.pick!=null,lv=q.lv===1?'<span class="tag e">쉬운 문제</span>':q.lv===2?'<span class="tag">한 단계 위</span>':'';
+  app.innerHTML=`<div class="top">${back(P.from,'그만하기')}<b>${P.i+1} / ${P.q.length}</b></div><p class="s">${lv} ${SKILLS[q.t].n}${P.q.indexOf(q.id)<P.i?' · 한 번 더!':''}</p>${passBox(q.p,!d,d)}<div class="paper">${qCard(q,P.i+1,{pick:P.pick,done:d})}${d?exBox(q,P.pick):''}</div>${d?`<button class="btn p w" data-next>${P.i+1<P.q.length?'다음 문제':'결과 보기'}</button>`:''}`;
+}
+
+/* 모의고사 */
+const setOf=id=>MOCKS.find(m=>m.id===id);
+const mcOf=m=>m.qs.filter(q=>!q.essay),esOf=m=>m.qs.find(q=>q.essay);
+function vMock(){
+  app.innerHTML=`<h1>모의고사</h1><p>작년 기출과 같은 순서와 배점이에요. 객관식 23문항(96점)과 서술형 1문항(4점), 45분.</p><div class="list">${MOCKS.map(m=>{const h=S.hist.filter(x=>x.set===m.id).pop(),c=S.ex[m.id];return`<div class="paper" style="margin:0"><div class="row"><div class="g"><b>${m.title}</b><br><span class="s">${m.sub}</span></div>${h?`<b style="color:var(--green);font-size:1.4rem">${score(h).tot}점</b>`:''}</div><div class="row" style="margin-top:12px"><button class="btn p g" data-go="exam/${m.id}">${c?'이어서 풀기':h?'다시 풀기':'시작하기'}</button>${h?`<button class="btn g" data-go="res/${S.hist.indexOf(h)}">분석 보기</button>`:''}</div></div>`}).join('')}</div>
+  ${S.hist.length?`<h2>점수 기록</h2><div class="paper"><table style="margin:0"><tr><th>날짜</th><th>시험</th><th>객관식</th><th>총점</th></tr><tr><td>처음</td><td>학원 모의고사</td><td></td><td>96점</td></tr>${S.hist.map((h,i)=>{const s=score(h),d=new Date(h.at);return`<tr><td>${d.getMonth()+1}/${d.getDate()}</td><td><button data-go="res/${i}" style="text-decoration:underline;padding:0">${setOf(h.set).title}</button></td><td>${s.ok}/${s.n}</td><td>${s.tot}점</td></tr>`}).join('')}</table></div>`:''}
+  <h2>풀 때 이렇게</h2><div class="paper"><ul style="margin:0"><li>헷갈리면 문제 아래 <b>△ 헷갈려요</b>를 눌러 두세요. 채점할 때 따로 분석해요.</li><li>시험 중에는 해석과 단어 뜻이 안 나와요. 채점하면 모두 볼 수 있어요.</li><li>다 풀고 시간이 남으면 17~23번 문법부터 다시 보세요.</li><li>중간에 나가도 답은 저장돼요.</li></ul></div>`;
+}
+function vExam(id){
+  const m=setOf(id);if(!m)return go('mock');
+  const e=S.ex[id]||(S.ex[id]={a:{},f:{},t:0,w:''});save();
+  let last='';
+  const body=m.qs.map((q,i)=>{let h='';if(q.p&&q.p!==last){const g=m.qs.map((x,j)=>x.p===q.p?j+1:0).filter(Boolean);h=`<h2>[${g[0]}~${g[g.length-1]}] 다음 글을 읽고, 물음에 답하시오.</h2>${passBox(q.p,1)}`}last=q.p||'';
+    return h+`<div class="paper" id="q${i+1}">${q.essay?'<p class="s">서술형</p>':''}<div data-card="${q.id}">${qCard(q,q.essay?'1':i+1,{pick:e.a[q.id],pt:POINTS[i]})}</div>${q.essay?`<textarea id="essay" lang="en" spellcheck="false" autocapitalize="sentences" aria-label="서술형 답안" placeholder="영어 문장으로 답안을 쓰세요.">${esc(e.w)}</textarea>`:`<div style="margin-top:8px"><button class="chip ${e.f[q.id]?'on':''}" data-flag="${q.id}" aria-pressed="${!!e.f[q.id]}">△ 헷갈려요</button></div>`}</div>`}).join('');
+  app.innerHTML=`<div class="top">${back('mock','나가기')}<b id="clock"></b><span id="cnt"></span></div><h1>${m.title}</h1>${body}<div class="paper" id="omrbox"></div>`;
+  drawOmr(m);
+  const show=()=>{const c=$('#clock');c.textContent=mmss(2700-e.t);c.style.color=e.t>2400?'var(--red)':''};
+  show();tick=setInterval(()=>{if(!$('#clock'))return clearInterval(tick);if(!document.hidden){e.t++;if(e.t%5===0)save()}show()},1000);
+  $('#essay').oninput=x=>{e.w=x.target.value;save()};
+}
+function drawOmr(m){const e=S.ex[m.id],mc=mcOf(m),N=mc.length,n=mc.filter(q=>e.a[q.id]).length,f=mc.filter(q=>e.f[q.id]).length;$('#cnt').textContent=n+'/'+N;
+  $('#omrbox').innerHTML=`<b>답안 확인</b> <span class="s">${n===N?'모두 골랐어요':'빈칸 '+(N-n)+'개'}${f?' · 주황 줄은 △ 표시한 문제':''}</span><div class="omr" style="margin:12px 0">${mc.map((q,i)=>`<button class="${e.a[q.id]?'d':''} ${e.f[q.id]?'f':''}" data-jump="q${i+1}" aria-label="${i+1}번으로 가기">${i+1}</button>`).join('')}</div><button class="btn p w" data-submit="${m.id}">${n===N?'채점하기':'빈칸이 있어도 채점하기'}</button>`}
+function submit(id){
+  const m=setOf(id),e=S.ex[id];clearInterval(tick);
+  mcOf(m).forEach(q=>rec(q.id,e.a[q.id]||0,e.a[q.id]===q.a));
+  const w=(e.w||'').replace(/\s+/g,' ').trim(),ck=esOf(m).chk.map(c=>w&&new RegExp(c[2],'i').test(w)?1:0);
+  S.hist.push({set:id,at:Date.now(),a:e.a,f:e.f,t:e.t,w,ck,r:{}});delete S.ex[id];save();location.replace('#res/'+(S.hist.length-1));
+}
+function score(h){const m=setOf(h.set),mc=mcOf(m);let p=0,ok=0;mc.forEach((q,i)=>{if(h.a[q.id]===q.a){p+=POINTS[i];ok++}});const es=esOf(m).chk.reduce((s,c,i)=>s+(h.ck[i]?c[1]:0),0);return{ok,n:mc.length,es,tot:Math.round((p+es)*10)/10}}
+const WHY=['개념이 헷갈렸어요','문제를 잘못 읽었어요','단어 뜻을 몰랐어요'];const CHEER=['맞았어요!','정확해요!','규칙을 제대로 썼어요!','좋아요, 이제 내 거예요!'];
+const WHYFB=['개념 카드를 다시 읽고 드릴을 한 판 해요.','문제에서 묻는 말(않은, 모두, 대답할 수 없는)에 동그라미를 치고 풀어요.','해설 아래 단어 풀이를 🔊로 들으며 소리 내어 세 번 읽어요.'];
+function vRes(i){
+  const h=S.hist[i];if(!h)return go('mock');
+  const m=setOf(h.set),s=score(h),mc=mcOf(m),N=mc.length,es=esOf(m),st={},good=q=>h.a[q.id]===q.a;
+  mc.forEach(q=>{const o=st[q.t]||(st[q.t]={n:0,ok:0});o.n++;if(good(q))o.ok++});
+  const wr=mc.filter(q=>!good(q)),sk=[...new Set(wr.map(q=>q.t))].sort((a,b)=>(st[b].n-st[b].ok)-(st[a].n-st[a].ok));
+  const sure=wr.filter(q=>h.a[q.id]&&!h.f[q.id]),luck=mc.filter(q=>good(q)&&h.f[q.id]),blank=wr.filter(q=>!h.a[q.id]);
+  const gq=mc.slice(16),gr=gq.filter(good).length,rd=mc.slice(0,16).filter(good).length,prev=S.hist.slice(0,i).filter(x=>x.set===h.set).pop(),min=Math.round(h.t/60);
+  const num=q=>m.qs.indexOf(q)+1,nums=a=>a.map(num).join(', ')+'번',pts=[];
+  pts.push(s.tot>=96?`<b>${s.tot}점!</b> 학원 모의고사 96점과 같거나 더 높아요. 100점까지 ${Math.round((100-s.tot)*10)/10}점 남았어요.`:`<b>${s.ok}/${N}문제</b> 맞혔어요. 아래 ‘점수 올릴 곳’만 채우면 금방 올라가요.`);
+  pts.push(`어휘·대화·본문(1~16번) ${rd}/16${rd>=15?'. 역시 탄탄해요!':'. 틀린 문제의 단어 풀이를 꼭 읽어요.'}`);
+  pts.push(gr===gq.length?`문법(17~23번) ${gr}/${gq.length}. 5점짜리 문법까지 완벽해요!`:`문법(17~23번) ${gr}/${gq.length}. 열쇠 1~3을 열면 여기가 가장 크게 올라요.`);
+  if(sure.length)pts.push(`<b>${nums(sure)}</b>: 확신하고 골랐는데 답이 달랐어요. 해설을 읽으면 규칙 하나가 바로잡혀요.`);
+  if(luck.length)pts.push(`<b>${nums(luck)}</b>: 헷갈렸지만 맞혔어요. 감이 좋아요! 해설로 확실하게 다져요.`);
+  if(blank.length)pts.push(`<b>${nums(blank)}</b>: 비워 두었어요. 아닌 선지를 지우고 남은 것 중에서라도 꼭 골라요.`);
+  if(s.es<4)pts.push(`서술형 ${s.es}/4. 모범 답안과 비교하고, 단어 수와 시제를 다시 확인해요.`);
+  if(h.t<1800&&wr.length)pts.push(`${Math.max(1,min)}분 만에 끝냈어요. 남은 시간에 17~23번 문법을 한 번 더 보고 내요.`);
+  if(h.t>2700)pts.push(`시험 시간 45분을 ${Math.ceil((h.t-2700)/60)}분 넘겼어요. 본문 문제는 질문을 먼저 읽고 지문으로 가요.`);
+  if(prev){const d=Math.round((s.tot-score(prev).tot)*10)/10;pts.push(d>0?`지난번보다 ${d}점 올랐어요!`:d<0?`지난번보다 ${-d}점 낮아요. 컨디션 탓일 수 있어요. 다시 잡기로 회복해요.`:'지난번과 점수가 같아요. 다시 잡기로 한 단계 올려요.')}
+  const cnt=[0,1,2].map(k=>wr.filter(q=>h.r[q.id]===k).length),mx=Math.max(...cnt);
+  app.innerHTML=back('mock','모의고사')+`<h1>${m.title} 결과</h1><div class="paper"><div class="score">${s.tot}<small style="font-size:1.2rem">점</small></div><p class="s">객관식 ${s.ok}/${N} · 서술형 ${s.es}/4 · ${mmss(h.t)} 걸림</p>
+  <div class="sheet">${mc.map((q,j)=>`<div>${j+1}${good(q)?CIR:SLA}</div>`).join('')}</div></div>
+  <h2>오늘의 한 줄 평</h2><div class="paper"><ul style="margin:0">${pts.map(p=>`<li style="margin-bottom:6px">${p}</li>`).join('')}</ul></div>
+  <div class="paper">${skillBars(st)}</div>
+  ${sk.length?`<h2>점수 올릴 곳</h2><p class="s">여기만 채우면 다음 회차에 바로 올라요.</p><div class="list">${sk.map(k=>`<div class="paper" style="margin:0"><b>${SKILLS[k].n}</b><br><span class="s">${nums(wr.filter(q=>q.t===k))}${PAST.some(p=>p.t===k)?' · 문제집에서도 놓친 유형':''}</span><p style="margin-top:6px">${SKILLS[k].fb}</p><div class="row"><button class="btn" data-go="l/${SKILLS[k].les}">개념 다시 보기</button><button class="btn" data-start="${k}">쉬운 문제부터 풀기</button></div></div>`).join('')}</div>`:'<div class="paper good"><b>객관식을 모두 맞혔어요! 이대로 시험 보러 가요.</b></div>'}
+  ${wr.length?`<h2>다시 잡을 문제</h2><p>해설과 단어 뜻을 읽고, 왜 헷갈렸는지 골라요. 이유를 알면 다음엔 안 속아요.</p>${mx?`<p class="rule">${WHY.map((t,k)=>cnt[k]?`${t} ${cnt[k]}개`:'').filter(Boolean).join(' · ')}<br><b>${WHYFB[cnt.indexOf(mx)]}</b></p>`:''}${wr.map(q=>rev(q,h,num(q),i)).join('')}`:''}
+  <h2>서술형</h2><div class="paper">${qCard(es,'1')}<p><b>내 답안</b><br><span lang="en">${h.w?esc(h.w):'쓰지 않았어요.'}</span></p><p><b>모범 답안</b> ${sayBtn(es.model)}<br><span lang="en">${es.model}</span></p><div class="ex"><p>앱이 낱말만 보고 먼저 채점했어요. 모범 답안과 비교해서 직접 고쳐요.</p>${es.chk.map((c,k)=>`<label class="ck"><input type="checkbox" data-ck="${i}:${k}" ${h.ck[k]?'checked':''}><span>${c[0]} <small>${c[1]}점</small></span></label>`).join('')}<p>${es.ex}</p>${words(es.w)}</div></div>
+  <details class="paper"><summary>맞힌 문제 해설도 보기</summary>${mc.filter(good).map(q=>`<div style="border-top:1px solid var(--line);padding:18px 0">${passBox(q.p,0,1)}${qCard(q,num(q),{pick:h.a[q.id],done:1})}${exBox(q,h.a[q.id])}</div>`).join('')}</details>
+  ${wr.length?`<button class="btn p w" data-retry="${i}">이 문제들 다시 잡기</button>`:''}`;
+}
+const rev=(q,h,n,i)=>`<div class="paper" id="r${q.id}">${passBox(q.p,0,1)}${qCard(q,n,{pick:h.a[q.id],done:1})}${exBox(q,h.a[q.id])}<p style="margin:14px 0 6px"><b>왜 헷갈렸을까요?</b></p><div class="chips">${WHY.map((t,k)=>`<button class="chip ${h.r[q.id]===k?'on':''}" data-why="${i}:${q.id}:${k}" aria-pressed="${h.r[q.id]===k}">${t}</button>`).join('')}</div></div>`;
+
+/* 오답노트 */
+function vNote(){
+  const ids=wrongIds(),by={},any=Object.keys(S.q).length;ids.forEach(id=>(by[ALL[id].t]||(by[ALL[id].t]=[])).push(id));
+  const ks=Object.keys(by).sort((a,b)=>by[b].length-by[a].length);
+  app.innerHTML=`<h1>다시 잡기</h1>${ids.length?`<p>한 번 더 풀어서 맞히면 여기서 사라져요. 하나씩 지워 봐요!</p><button class="btn p w" data-note="all">${ids.length}문제 다시 잡기</button><h2>유형별</h2><div class="list">${ks.map(k=>`<button class="li" data-note="${k}"><span class="g"><b>${SKILLS[k].n}</b><span class="s">${SKILLS[k].fb}</span></span><span class="r">${by[k].length}개</span></button>`).join('')}</div>`:`<div class="paper"><p>${any?'다 잡았어요! 모의고사로 실력을 확인해 봐요.':'문제를 풀다가 헷갈린 것만 여기에 모여요.'}</p><button class="btn p" data-go="${any?'mock':'prac'}">${any?'모의고사 풀기':'문제 풀러 가기'}</button></div>`}`;
+}
+
+/* 다시 그린 뒤에도 보던 자리를 지킨다 */
+function keep(sel,draw){const a=$(sel),y=a?a.getBoundingClientRect().top:0;draw();const b=$(sel);if(b)scrollBy(0,b.getBoundingClientRect().top-y)}
+document.addEventListener('click',ev=>{
+  const b=ev.target.closest('button');if(!b)return;const d=b.dataset,H=location.hash.slice(1)||'home';
+  if(d.say)return say(d.say);
+  if(d.go)return go(d.go);
+  if(d.start){const weak=d.start==='weak',ks=weak?WEAK:d.start.split(',');
+    let l=PRACTICE.filter(q=>ks.includes(q.t));l=weak?order(shuf(l)).slice(0,15):order(l);return start(l,H==='q'?'prac':H)}
+  if(d.pick){const[id,k]=d.pick.split(':');
+    if(H.startsWith('exam/')){const M=setOf(H.slice(5)),e=S.ex[M.id],n=M.qs.findIndex(q=>q.id===id);e.a[id]=e.a[id]===+k?undefined:+k;save();document.querySelector(`[data-card="${id}"]`).innerHTML=qCard(ALL[id],n+1,{pick:e.a[id],pt:POINTS[n]});drawOmr(M);const f=document.querySelector(`[data-pick="${id}:${k}"]`);return f&&f.focus({preventScroll:true})}
+    P.pick=+k;const ok=P.pick===ALL[id].a;rec(id,+k,ok);
+    if(P.q.indexOf(id)===P.i){P.done++;if(ok)P.ok++;else P.q.push(id)}
+    keep('.q',vQ);const v=$('.ex');return v&&v.scrollIntoView({block:'nearest'})}
+  if('next'in d){P.i++;P.pick=null;vQ();return scrollTo(0,0)}
+  if(d.flag){const M=setOf(H.slice(5)),e=S.ex[M.id];e.f[d.flag]=!e.f[d.flag];save();b.classList.toggle('on',e.f[d.flag]);b.setAttribute('aria-pressed',e.f[d.flag]);return drawOmr(M)}
+  if(d.jump){$('#'+d.jump).scrollIntoView();return scrollBy(0,-70)}
+  if(d.submit)return submit(d.submit);
+  if(d.why){const[i,id,k]=d.why.split(':');S.hist[i].r[id]=+k;save();return keep('#r'+id,()=>vRes(+i))}
+  if(d.retry){const h=S.hist[d.retry];return start(setOf(h.set).qs.filter(q=>!q.essay&&h.a[q.id]!==q.a),H)}
+  if(d.note)return start(wrongIds().map(i=>ALL[i]).filter(q=>d.note==='all'||q.t===d.note),'note');
+  if(d.d){if(d.d==='re')return vDrill(D.id);if(d.d==='next'){D.i++;D.opts=null;return drawD()}
+    const x=D.it[D.i],dr=DRILLS[D.id],v=dr.mc?D.opts[+d.d]:dr.c[+d.d][0];if(v===x[1])D.ok++;else D.miss.push(x);drawD(+d.d);$('.ex').scrollIntoView({block:'nearest'})}
+});
+document.addEventListener('change',ev=>{const c=ev.target.dataset.ck;if(c){const[i,k]=c.split(':');S.hist[i].ck[k]=ev.target.checked?1:0;save();keep('.ck',()=>vRes(+i))}});
+function route(){
+  clearInterval(tick);if(window.speechSynthesis)speechSynthesis.cancel();const[a,b]=(location.hash.slice(1)||'home').split('/');
+  $('#nav').style.display=a==='exam'?'none':'flex';
+  ({home:vHome,past:vPast,learn:vLearn,l:()=>vLesson(b),d:()=>vDrill(b),prac:vPrac,q:vQ,mock:vMock,exam:()=>vExam(b),res:()=>vRes(+b),note:vNote}[a]||vHome)();
+  const t={past:'learn',l:'learn',d:'learn',q:'prac',exam:'mock',res:'mock'}[a]||a;
+  document.querySelectorAll('nav button').forEach(n=>n.classList.toggle('on',n.dataset.go===t));scrollTo(0,0);
+}
+addEventListener('hashchange',route);route();
+
+</script></body></html>
